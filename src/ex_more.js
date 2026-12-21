@@ -54,7 +54,7 @@ export const underhand_pulldown={name:'underhand-lat-pulldown',fedb:['Underhand_
   camera:{az:30,el:6,d:5.7,at:[0,1.06,.16]},
   pose(b,t,P){const p=rep(t,this.tempo),i={};pulldown(b,p,P,i,{x:.165,palm:()=>bk,pole:[.25,-.9,.35],handle:X,to:V(0,1.395,.175)});return{p,...i}}};
 export const bb_shrug={name:'barbell-shrug',fedb:['Barbell_Shrug'],es:'Encogimientos con barra',en:'Barbell shrug',tempo:[1.0,.5,1.3,.4],duration:3.2,primary:['traps'],secondary:['forearm'],gear:['barbell'],camera:{az:40,el:8,d:4.8,at:[0,.94,.05]},
-  pose(b,t,P){const p=rep(t,this.tempo),i={};stand(b,{info:i,t:{shrug:lerp(-9,21,p),scap:4}});const at=pullBar(b,P,{x:.25,info:i,gap:.03});P.barbell.position.copy(at).setX(0);i.barY=at.y;i.barZ=at.z;return{p,...i}}};
+  pose(b,t,P){const p=rep(t,this.tempo),i={};stand(b,{info:i,t:{shrug:lerp(-9,21,p),scap:4}});const at=pullBar(b,P,{x:.25,info:i,gap:.03,fz:.15});P.barbell.position.copy(at).setX(0);i.barY=at.y;i.barZ=at.z;return{p,...i}}};
 
 // ---------- legs ----------
 export const sumo={name:'sumo-deadlift',fedb:['Sumo_Deadlift'],es:'Peso muerto sumo',en:'Sumo deadlift',tempo:[1.5,.35,1.75,.4],duration:4,primary:['glutes','quads','hamstrings'],secondary:['adductors','lowerback','traps','forearm'],gear:['barbell'],
