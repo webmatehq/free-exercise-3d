@@ -35,7 +35,7 @@ Los ángulos son de flexión: 0° = articulación recta.
 | Pies | Tobillos flexionados, apoyo en los dedos | ACE |
 | Músculos | Principal: pectoral. Secundarios: tríceps, deltoides anterior | NASM |
 
-## Los otros 42 ejercicios
+## Los otros 53 ejercicios
 FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n de la biblioteca de ACE.
 
 | Ejercicio | Técnica usada | Fuentes | Decisión propia o diferencia |
@@ -73,6 +73,17 @@ FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n d
 | Remo a una mano | Rodilla y mano en el banco, espalda plana, sin girar el tronco | FEDB, ACE 126 | — |
 | Remo en polea | Rodillas algo flexionadas, espalda recta, agarre en V al abdomen | FEDB, ACE 48 | Tronco se mueve ±6° |
 | Face pull | Polea alta, manos hacia la parte alta del pecho separándose, codos atrás, brazos casi paralelos al suelo | FEDB (que la lleva a la cara) | Final en el pecho alto, no en la cara, decisión propia; agarre con palmas abajo |
+| Press de banca agarre cerrado | Manos a ~34 cm, codos pegados al cuerpo, barra a la parte baja del pecho | FEDB | Ancho de agarre |
+| Press inclinado con barra | Banco inclinado, barra al pecho alto, sube en línea recta sobre los hombros | FEDB | Banco a ~38° |
+| Extensión de tríceps en polea con cuerda | Brazo pegado y quieto, las manos se separan al final | FEDB | — |
+| Patada de tríceps | Tronco inclinado, brazo paralelo al tronco y quieto, solo se extiende el codo | FEDB | Las dos manos a la vez; tronco a 62° |
+| Remo inclinado con mancuernas | Espalda plana, palmas enfrentadas, mancuernas hacia la cadera | FEDB | Tronco a 68° |
+| Remo en banco inclinado | Pecho apoyado en el banco, codos hacia atrás pegados al cuerpo | FEDB | Banco a ~42° |
+| Jalón al pecho agarre supino | Palmas hacia ti, agarre al ancho de hombros, barra al pecho alto | FEDB | Torso a 20° |
+| Encogimientos con barra | Brazos rectos, solo suben los hombros | FEDB | Barra delante de los muslos |
+| Peso muerto sumo | Pies muy abiertos con puntas afuera, agarre por dentro de las rodillas, tronco más vertical | FEDB | Rodillas algo flexionadas al terminar |
+| Buenos días con barra | Barra en la espalda, rodillas casi rectas, cadera atrás hasta ~70° | FEDB | — |
+| Zancada hacia atrás | Paso atrás, rodilla trasera cerca del suelo, tronco erguido | FEDB | Paso de 82 cm |
 | Pájaros en banco inclinado | Pecho en el banco, codo algo flexionado, hasta la altura de los hombros | FEDB, ACE 34 | Banco a 42° del suelo: ACE propone 45–60° |
 | Encogimientos | Solo suben los hombros, brazos rectos, sin rotar | FEDB, ACE 75 y 72 | Recorrido de ~9 cm |
 | Curl con barra | Agarre al ancho de hombros, brazo quieto, barra a la altura del hombro | FEDB | — |

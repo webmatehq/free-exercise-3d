@@ -1,8 +1,8 @@
 # free-exercise-3d
 
-45 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
+56 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
 
-*45 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
+*56 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
 
 ![Preview of all the animations](preview.webp)
 
@@ -99,6 +99,21 @@ Click an image to open its video.
 </tr>
 <tr>
 <td align="center" width="25%"><a href="out/russian-twist.mp4"><img src="out/russian-twist.webp" width="200" alt="Russian twist"></a><br><b>Russian twist</b><br>Giro ruso</td>
+<td align="center" width="25%"><a href="out/barbell-shrug.mp4"><img src="out/barbell-shrug.webp" width="200" alt="Barbell shrug"></a><br><b>Barbell shrug</b><br>Encogimientos con barra</td>
+<td align="center" width="25%"><a href="out/close-grip-barbell-bench-press.mp4"><img src="out/close-grip-barbell-bench-press.webp" width="200" alt="Close-grip barbell bench press"></a><br><b>Close-grip barbell bench press</b><br>Press de banca agarre cerrado</td>
+<td align="center" width="25%"><a href="out/bent-over-dumbbell-row.mp4"><img src="out/bent-over-dumbbell-row.webp" width="200" alt="Bent-over dumbbell row"></a><br><b>Bent-over dumbbell row</b><br>Remo inclinado con mancuernas</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/good-morning.mp4"><img src="out/good-morning.webp" width="200" alt="Good morning"></a><br><b>Good morning</b><br>Buenos días con barra</td>
+<td align="center" width="25%"><a href="out/incline-barbell-bench-press.mp4"><img src="out/incline-barbell-bench-press.webp" width="200" alt="Incline barbell bench press"></a><br><b>Incline barbell bench press</b><br>Press inclinado con barra</td>
+<td align="center" width="25%"><a href="out/incline-dumbbell-row.mp4"><img src="out/incline-dumbbell-row.webp" width="200" alt="Incline dumbbell row"></a><br><b>Incline dumbbell row</b><br>Remo con mancuernas en banco inclinado</td>
+<td align="center" width="25%"><a href="out/dumbbell-triceps-kickback.mp4"><img src="out/dumbbell-triceps-kickback.webp" width="200" alt="Dumbbell triceps kickback"></a><br><b>Dumbbell triceps kickback</b><br>Patada de tríceps con mancuernas</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/dumbbell-reverse-lunge.mp4"><img src="out/dumbbell-reverse-lunge.webp" width="200" alt="Dumbbell reverse lunge"></a><br><b>Dumbbell reverse lunge</b><br>Zancada hacia atrás con mancuernas</td>
+<td align="center" width="25%"><a href="out/rope-triceps-pushdown.mp4"><img src="out/rope-triceps-pushdown.webp" width="200" alt="Rope triceps pushdown"></a><br><b>Rope triceps pushdown</b><br>Extensión de tríceps en polea con cuerda</td>
+<td align="center" width="25%"><a href="out/sumo-deadlift.mp4"><img src="out/sumo-deadlift.webp" width="200" alt="Sumo deadlift"></a><br><b>Sumo deadlift</b><br>Peso muerto sumo</td>
+<td align="center" width="25%"><a href="out/underhand-lat-pulldown.mp4"><img src="out/underhand-lat-pulldown.webp" width="200" alt="Underhand lat pulldown"></a><br><b>Underhand lat pulldown</b><br>Jalón al pecho agarre supino</td>
 </tr>
 </table>
 
@@ -123,7 +138,7 @@ Everything in this repository is released under [CC0 1.0](LICENSE). The body com
 
 ## En español
 
-45 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
+56 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
 
 - **Videos:** en [`out/`](out), cada ejercicio tiene un video de 1080 px, otro de 540 px para móvil y una imagen fija.
 - **Lista:** [`catalog.json`](catalog.json) tiene los nombres en español e inglés, los músculos y la duración.

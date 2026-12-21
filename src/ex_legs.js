@@ -98,3 +98,4 @@ export const zercher={name:'zercher-squat',fedb:['Zercher_Squats'],es:'Sentadill
     const D=dirs(b),W=(x,y,z)=>D.rt.clone().multiplyScalar(x).addScaledVector(D.up,y).addScaledVector(D.fw,z);bar=V();
     for(const s of SIDES){const g=sg(s),u=W(g*.02,-1,.42).normalize(),f=W(-g*.56,.70,.44).normalize(),r=arc(b,s,u,f,W(g*.5,.6,-.3),W(-g,0,-.2));i['el'+s]=r.flex;i['ar'+s]=r.short;const e=f.clone().sub(u);e.x=0;bar.add(r.elbow.clone().setX(0).addScaledVector(e.normalize(),.100).multiplyScalar(.5))}if(!this.fit){const j=b.ix.spine01;this.rest=bar.clone().sub(b.p[j]).applyQuaternion(b.q[j].clone().invert()).add(b.bones[j].h)}}this.fit=true;
     P.barbell.position.copy(bar);i.barZ=bar.z;i.barY=bar.y;return{p,...i}}};
+export {squat as _squat,flat as _flat,pullBar as _pullBar,both as _both};

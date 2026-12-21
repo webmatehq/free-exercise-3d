@@ -845,5 +845,216 @@
   "video": "out/russian-twist.mp4",
   "video_small": "out/russian-twist-540.mp4",
   "poster": "out/russian-twist.webp"
+ },
+ {
+  "id": "barbell-shrug",
+  "name_en": "Barbell shrug",
+  "name_es": "Encogimientos con barra",
+  "primary": [
+   "traps"
+  ],
+  "secondary": [
+   "forearm"
+  ],
+  "duration": 3.2,
+  "free_exercise_db_ids": [
+   "Barbell_Shrug"
+  ],
+  "video": "out/barbell-shrug.mp4",
+  "video_small": "out/barbell-shrug-540.mp4",
+  "poster": "out/barbell-shrug.webp"
+ },
+ {
+  "id": "close-grip-barbell-bench-press",
+  "name_en": "Close-grip barbell bench press",
+  "name_es": "Press de banca agarre cerrado",
+  "primary": [
+   "triceps",
+   "chest"
+  ],
+  "secondary": [
+   "frontdelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Close-Grip_Barbell_Bench_Press"
+  ],
+  "video": "out/close-grip-barbell-bench-press.mp4",
+  "video_small": "out/close-grip-barbell-bench-press-540.mp4",
+  "poster": "out/close-grip-barbell-bench-press.webp"
+ },
+ {
+  "id": "bent-over-dumbbell-row",
+  "name_en": "Bent-over dumbbell row",
+  "name_es": "Remo inclinado con mancuernas",
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt",
+   "lowerback"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Bent_Over_Two-Dumbbell_Row"
+  ],
+  "video": "out/bent-over-dumbbell-row.mp4",
+  "video_small": "out/bent-over-dumbbell-row-540.mp4",
+  "poster": "out/bent-over-dumbbell-row.webp"
+ },
+ {
+  "id": "good-morning",
+  "name_en": "Good morning",
+  "name_es": "Buenos días con barra",
+  "primary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "lowerback"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Good_Morning"
+  ],
+  "video": "out/good-morning.mp4",
+  "video_small": "out/good-morning-540.mp4",
+  "poster": "out/good-morning.webp"
+ },
+ {
+  "id": "incline-barbell-bench-press",
+  "name_en": "Incline barbell bench press",
+  "name_es": "Press inclinado con barra",
+  "primary": [
+   "chest",
+   "frontdelt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Barbell_Incline_Bench_Press_-_Medium_Grip"
+  ],
+  "video": "out/incline-barbell-bench-press.mp4",
+  "video_small": "out/incline-barbell-bench-press-540.mp4",
+  "poster": "out/incline-barbell-bench-press.webp"
+ },
+ {
+  "id": "incline-dumbbell-row",
+  "name_en": "Incline dumbbell row",
+  "name_es": "Remo con mancuernas en banco inclinado",
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Dumbbell_Incline_Row"
+  ],
+  "video": "out/incline-dumbbell-row.mp4",
+  "video_small": "out/incline-dumbbell-row-540.mp4",
+  "poster": "out/incline-dumbbell-row.webp"
+ },
+ {
+  "id": "dumbbell-triceps-kickback",
+  "name_en": "Dumbbell triceps kickback",
+  "name_es": "Patada de tríceps con mancuernas",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Tricep_Dumbbell_Kickback"
+  ],
+  "video": "out/dumbbell-triceps-kickback.mp4",
+  "video_small": "out/dumbbell-triceps-kickback-540.mp4",
+  "poster": "out/dumbbell-triceps-kickback.webp"
+ },
+ {
+  "id": "dumbbell-reverse-lunge",
+  "name_en": "Dumbbell reverse lunge",
+  "name_es": "Zancada hacia atrás con mancuernas",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duration": 4.4,
+  "free_exercise_db_ids": [
+   "Dumbbell_Rear_Lunge"
+  ],
+  "video": "out/dumbbell-reverse-lunge.mp4",
+  "video_small": "out/dumbbell-reverse-lunge-540.mp4",
+  "poster": "out/dumbbell-reverse-lunge.webp"
+ },
+ {
+  "id": "rope-triceps-pushdown",
+  "name_en": "Rope triceps pushdown",
+  "name_es": "Extensión de tríceps en polea con cuerda",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Triceps_Pushdown_-_Rope_Attachment"
+  ],
+  "video": "out/rope-triceps-pushdown.mp4",
+  "video_small": "out/rope-triceps-pushdown-540.mp4",
+  "poster": "out/rope-triceps-pushdown.webp"
+ },
+ {
+  "id": "sumo-deadlift",
+  "name_en": "Sumo deadlift",
+  "name_es": "Peso muerto sumo",
+  "primary": [
+   "glutes",
+   "quads",
+   "hamstrings"
+  ],
+  "secondary": [
+   "adductors",
+   "lowerback",
+   "traps",
+   "forearm"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Sumo_Deadlift"
+  ],
+  "video": "out/sumo-deadlift.mp4",
+  "video_small": "out/sumo-deadlift-540.mp4",
+  "poster": "out/sumo-deadlift.webp"
+ },
+ {
+  "id": "underhand-lat-pulldown",
+  "name_en": "Underhand lat pulldown",
+  "name_es": "Jalón al pecho agarre supino",
+  "primary": [
+   "lats",
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "traps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Underhand_Cable_Pulldowns"
+  ],
+  "video": "out/underhand-lat-pulldown.mp4",
+  "video_small": "out/underhand-lat-pulldown-540.mp4",
+  "poster": "out/underhand-lat-pulldown.webp"
  }
 ]
