@@ -1,0 +1,133 @@
+# free-exercise-3d
+
+45 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
+
+*45 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
+
+![Preview of all the animations](preview.webp)
+
+Main muscles are shown in red and secondary muscles in orange.
+
+## What you get
+
+For each exercise, in [`out/`](out):
+
+| File | Contents |
+|---|---|
+| `<id>.mp4` | 1080 × 1080 video, 30 fps, no sound, loops |
+| `<id>-540.mp4` | The same video at 540 × 540, for phones |
+| `<id>.webp` | Still image |
+
+[`catalog.json`](catalog.json) lists every exercise with its English and Spanish names, muscles, duration, file paths and the matching ids in [free-exercise-db](https://github.com/yuhonas/free-exercise-db).
+
+To download everything, use **Code → Download ZIP**.
+
+## Please note
+
+No trainer or health professional has reviewed these animations yet. The movements follow published technique guides, listed in [`TECNICA.md`](TECNICA.md) (in Spanish), with our own choices marked. They are not medical advice. If you see a mistake, please open an issue.
+
+## Exercises
+
+Click an image to open its video.
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="out/dumbbell-biceps-curl.mp4"><img src="out/dumbbell-biceps-curl.webp" width="200" alt="Dumbbell biceps curl"></a><br><b>Dumbbell biceps curl</b><br>Curl de bíceps con mancuernas</td>
+<td align="center" width="25%"><a href="out/push-up.mp4"><img src="out/push-up.webp" width="200" alt="Push-up"></a><br><b>Push-up</b><br>Flexiones</td>
+<td align="center" width="25%"><a href="out/barbell-back-squat.mp4"><img src="out/barbell-back-squat.webp" width="200" alt="Barbell back squat"></a><br><b>Barbell back squat</b><br>Sentadilla con barra</td>
+<td align="center" width="25%"><a href="out/bodyweight-squat.mp4"><img src="out/bodyweight-squat.webp" width="200" alt="Bodyweight squat"></a><br><b>Bodyweight squat</b><br>Sentadilla sin peso</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/standing-dumbbell-calf-raise.mp4"><img src="out/standing-dumbbell-calf-raise.webp" width="200" alt="Standing dumbbell calf raise"></a><br><b>Standing dumbbell calf raise</b><br>Elevación de talones con mancuernas</td>
+<td align="center" width="25%"><a href="out/dumbbell-stiff-leg-deadlift.mp4"><img src="out/dumbbell-stiff-leg-deadlift.webp" width="200" alt="Dumbbell stiff-leg deadlift"></a><br><b>Dumbbell stiff-leg deadlift</b><br>Peso muerto piernas rígidas con mancuernas</td>
+<td align="center" width="25%"><a href="out/barbell-deadlift.mp4"><img src="out/barbell-deadlift.webp" width="200" alt="Barbell deadlift"></a><br><b>Barbell deadlift</b><br>Peso muerto con barra</td>
+<td align="center" width="25%"><a href="out/barbell-front-squat.mp4"><img src="out/barbell-front-squat.webp" width="200" alt="Barbell front squat"></a><br><b>Barbell front squat</b><br>Sentadilla frontal con barra</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/glute-bridge.mp4"><img src="out/glute-bridge.webp" width="200" alt="Glute bridge"></a><br><b>Glute bridge</b><br>Puente de glúteos</td>
+<td align="center" width="25%"><a href="out/barbell-hip-thrust.mp4"><img src="out/barbell-hip-thrust.webp" width="200" alt="Barbell hip thrust"></a><br><b>Barbell hip thrust</b><br>Hip thrust con barra</td>
+<td align="center" width="25%"><a href="out/lying-leg-curl.mp4"><img src="out/lying-leg-curl.webp" width="200" alt="Lying leg curl"></a><br><b>Lying leg curl</b><br>Curl femoral tumbado</td>
+<td align="center" width="25%"><a href="out/leg-extension.mp4"><img src="out/leg-extension.webp" width="200" alt="Leg extension"></a><br><b>Leg extension</b><br>Extensión de piernas en máquina</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/leg-press.mp4"><img src="out/leg-press.webp" width="200" alt="Leg press"></a><br><b>Leg press</b><br>Prensa de piernas</td>
+<td align="center" width="25%"><a href="out/dumbbell-forward-lunge.mp4"><img src="out/dumbbell-forward-lunge.webp" width="200" alt="Dumbbell forward lunge"></a><br><b>Dumbbell forward lunge</b><br>Zancada al frente con mancuernas</td>
+<td align="center" width="25%"><a href="out/barbell-romanian-deadlift.mp4"><img src="out/barbell-romanian-deadlift.webp" width="200" alt="Barbell Romanian deadlift"></a><br><b>Barbell Romanian deadlift</b><br>Peso muerto rumano con barra</td>
+<td align="center" width="25%"><a href="out/dumbbell-bulgarian-split-squat.mp4"><img src="out/dumbbell-bulgarian-split-squat.webp" width="200" alt="Dumbbell Bulgarian split squat"></a><br><b>Dumbbell Bulgarian split squat</b><br>Sentadilla búlgara con mancuernas</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/zercher-squat.mp4"><img src="out/zercher-squat.webp" width="200" alt="Zercher squat"></a><br><b>Zercher squat</b><br>Sentadilla Zercher</td>
+<td align="center" width="25%"><a href="out/barbell-bench-press.mp4"><img src="out/barbell-bench-press.webp" width="200" alt="Barbell bench press"></a><br><b>Barbell bench press</b><br>Press de banca con barra</td>
+<td align="center" width="25%"><a href="out/dumbbell-bench-press.mp4"><img src="out/dumbbell-bench-press.webp" width="200" alt="Dumbbell bench press"></a><br><b>Dumbbell bench press</b><br>Press de banca con mancuernas</td>
+<td align="center" width="25%"><a href="out/seated-dumbbell-shoulder-press.mp4"><img src="out/seated-dumbbell-shoulder-press.webp" width="200" alt="Seated dumbbell shoulder press"></a><br><b>Seated dumbbell shoulder press</b><br>Press de hombros con mancuernas sentado</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/triceps-dip.mp4"><img src="out/triceps-dip.webp" width="200" alt="Triceps dip"></a><br><b>Triceps dip</b><br>Fondos en paralelas (tríceps)</td>
+<td align="center" width="25%"><a href="out/dumbbell-fly.mp4"><img src="out/dumbbell-fly.webp" width="200" alt="Dumbbell fly"></a><br><b>Dumbbell fly</b><br>Aperturas con mancuernas</td>
+<td align="center" width="25%"><a href="out/dumbbell-front-raise.mp4"><img src="out/dumbbell-front-raise.webp" width="200" alt="Dumbbell front raise"></a><br><b>Dumbbell front raise</b><br>Elevaciones frontales con mancuernas</td>
+<td align="center" width="25%"><a href="out/incline-dumbbell-press.mp4"><img src="out/incline-dumbbell-press.webp" width="200" alt="Incline dumbbell press"></a><br><b>Incline dumbbell press</b><br>Press inclinado con mancuernas</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/dumbbell-lateral-raise.mp4"><img src="out/dumbbell-lateral-raise.webp" width="200" alt="Dumbbell lateral raise"></a><br><b>Dumbbell lateral raise</b><br>Elevaciones laterales</td>
+<td align="center" width="25%"><a href="out/standing-dumbbell-triceps-extension.mp4"><img src="out/standing-dumbbell-triceps-extension.webp" width="200" alt="Standing dumbbell triceps extension"></a><br><b>Standing dumbbell triceps extension</b><br>Extensión de tríceps por encima de la cabeza</td>
+<td align="center" width="25%"><a href="out/standing-military-press.mp4"><img src="out/standing-military-press.webp" width="200" alt="Standing military press"></a><br><b>Standing military press</b><br>Press militar de pie</td>
+<td align="center" width="25%"><a href="out/triceps-pushdown.mp4"><img src="out/triceps-pushdown.webp" width="200" alt="Triceps pushdown"></a><br><b>Triceps pushdown</b><br>Extensión de tríceps en polea</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/skull-crusher.mp4"><img src="out/skull-crusher.webp" width="200" alt="Skull crusher (lying triceps extension)"></a><br><b>Skull crusher (lying triceps extension)</b><br>Rompecráneos (press francés tumbado)</td>
+<td align="center" width="25%"><a href="out/barbell-curl.mp4"><img src="out/barbell-curl.webp" width="200" alt="Barbell curl"></a><br><b>Barbell curl</b><br>Curl de bíceps con barra</td>
+<td align="center" width="25%"><a href="out/bent-over-barbell-row.mp4"><img src="out/bent-over-barbell-row.webp" width="200" alt="Bent-over barbell row"></a><br><b>Bent-over barbell row</b><br>Remo con barra inclinado</td>
+<td align="center" width="25%"><a href="out/seated-cable-row.mp4"><img src="out/seated-cable-row.webp" width="200" alt="Seated cable row"></a><br><b>Seated cable row</b><br>Remo sentado en polea</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/chin-up.mp4"><img src="out/chin-up.webp" width="200" alt="Chin-up"></a><br><b>Chin-up</b><br>Dominadas supinas (chin-up)</td>
+<td align="center" width="25%"><a href="out/crunch.mp4"><img src="out/crunch.webp" width="200" alt="Crunch"></a><br><b>Crunch</b><br>Crunch abdominal</td>
+<td align="center" width="25%"><a href="out/one-arm-dumbbell-row.mp4"><img src="out/one-arm-dumbbell-row.webp" width="200" alt="One-arm dumbbell row"></a><br><b>One-arm dumbbell row</b><br>Remo con mancuerna a una mano</td>
+<td align="center" width="25%"><a href="out/face-pull.mp4"><img src="out/face-pull.webp" width="200" alt="Face pull"></a><br><b>Face pull</b><br>Face pull en polea</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/hammer-curl.mp4"><img src="out/hammer-curl.webp" width="200" alt="Hammer curl"></a><br><b>Hammer curl</b><br>Curl martillo</td>
+<td align="center" width="25%"><a href="out/hanging-leg-raise.mp4"><img src="out/hanging-leg-raise.webp" width="200" alt="Hanging leg raise"></a><br><b>Hanging leg raise</b><br>Elevación de piernas colgado</td>
+<td align="center" width="25%"><a href="out/lying-leg-raise.mp4"><img src="out/lying-leg-raise.webp" width="200" alt="Lying leg raise"></a><br><b>Lying leg raise</b><br>Elevación de piernas tumbado en banco</td>
+<td align="center" width="25%"><a href="out/plank.mp4"><img src="out/plank.webp" width="200" alt="Plank"></a><br><b>Plank</b><br>Plancha</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/wide-grip-lat-pulldown.mp4"><img src="out/wide-grip-lat-pulldown.webp" width="200" alt="Wide-grip lat pulldown"></a><br><b>Wide-grip lat pulldown</b><br>Jalón al pecho agarre ancho</td>
+<td align="center" width="25%"><a href="out/pull-up.mp4"><img src="out/pull-up.webp" width="200" alt="Pull-up"></a><br><b>Pull-up</b><br>Dominadas (agarre prono)</td>
+<td align="center" width="25%"><a href="out/incline-reverse-fly.mp4"><img src="out/incline-reverse-fly.webp" width="200" alt="Incline reverse fly"></a><br><b>Incline reverse fly</b><br>Pájaros en banco inclinado</td>
+<td align="center" width="25%"><a href="out/dumbbell-shrug.mp4"><img src="out/dumbbell-shrug.webp" width="200" alt="Dumbbell shrug"></a><br><b>Dumbbell shrug</b><br>Encogimientos con mancuernas</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/russian-twist.mp4"><img src="out/russian-twist.webp" width="200" alt="Russian twist"></a><br><b>Russian twist</b><br>Giro ruso</td>
+</tr>
+</table>
+
+## Make your own
+
+The videos are drawn by code, so you can change the colours, the camera or the movement and export them again. You need Node, Python 3, ffmpeg and Google Chrome. It has only been run on Windows.
+
+```
+npm install
+pip install pillow numpy playwright
+python render.py pushup         # one exercise, by its key in src/
+python render.py               # all of them
+```
+
+The exercises are in `src/ex_*.js`. `check.py` looks for jumps and bad loops in every frame, and `clip.py` finds bars or dumbbells that go into the body.
+
+## License
+
+Everything in this repository is released under [CC0 1.0](LICENSE). The body comes from the [MakeHuman](https://github.com/makehumancommunity/makehuman) base model, whose assets are also CC0. Rendering uses [three.js](https://threejs.org) (MIT), which is installed separately.
+
+---
+
+## En español
+
+45 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
+
+- **Videos:** en [`out/`](out), cada ejercicio tiene un video de 1080 px, otro de 540 px para móvil y una imagen fija.
+- **Lista:** [`catalog.json`](catalog.json) tiene los nombres en español e inglés, los músculos y la duración.
+- **Colores:** en rojo, los músculos principales; en naranja, los secundarios.
+- **Descargar todo:** botón **Code → Download ZIP**.
+
+**Aviso:** ningún entrenador ni profesional de la salud ha revisado todavía estas animaciones. Siguen guías de técnica publicadas, que están en [`TECNICA.md`](TECNICA.md). No son consejo médico. Si ves un error, abre un *issue*.

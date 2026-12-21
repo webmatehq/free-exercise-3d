@@ -1,0 +1,849 @@
+[
+ {
+  "id": "dumbbell-biceps-curl",
+  "name_en": "Dumbbell biceps curl",
+  "name_es": "Curl de bíceps con mancuernas",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Dumbbell_Bicep_Curl"
+  ],
+  "video": "out/dumbbell-biceps-curl.mp4",
+  "video_small": "out/dumbbell-biceps-curl-540.mp4",
+  "poster": "out/dumbbell-biceps-curl.webp"
+ },
+ {
+  "id": "push-up",
+  "name_en": "Push-up",
+  "name_es": "Flexiones",
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duration": 3.6,
+  "free_exercise_db_ids": [
+   "Pushups"
+  ],
+  "video": "out/push-up.mp4",
+  "video_small": "out/push-up-540.mp4",
+  "poster": "out/push-up.webp"
+ },
+ {
+  "id": "barbell-back-squat",
+  "name_en": "Barbell back squat",
+  "name_es": "Sentadilla con barra",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lowerback",
+   "adductors"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Barbell_Squat",
+   "Barbell_Full_Squat"
+  ],
+  "video": "out/barbell-back-squat.mp4",
+  "video_small": "out/barbell-back-squat-540.mp4",
+  "poster": "out/barbell-back-squat.webp"
+ },
+ {
+  "id": "bodyweight-squat",
+  "name_en": "Bodyweight squat",
+  "name_es": "Sentadilla sin peso",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Bodyweight_Squat"
+  ],
+  "video": "out/bodyweight-squat.mp4",
+  "video_small": "out/bodyweight-squat-540.mp4",
+  "poster": "out/bodyweight-squat.webp"
+ },
+ {
+  "id": "standing-dumbbell-calf-raise",
+  "name_en": "Standing dumbbell calf raise",
+  "name_es": "Elevación de talones con mancuernas",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "duration": 3.2,
+  "free_exercise_db_ids": [
+   "Standing_Dumbbell_Calf_Raise"
+  ],
+  "video": "out/standing-dumbbell-calf-raise.mp4",
+  "video_small": "out/standing-dumbbell-calf-raise-540.mp4",
+  "poster": "out/standing-dumbbell-calf-raise.webp"
+ },
+ {
+  "id": "dumbbell-stiff-leg-deadlift",
+  "name_en": "Dumbbell stiff-leg deadlift",
+  "name_es": "Peso muerto piernas rígidas con mancuernas",
+  "primary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "lowerback"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Stiff-Legged_Dumbbell_Deadlift"
+  ],
+  "video": "out/dumbbell-stiff-leg-deadlift.mp4",
+  "video_small": "out/dumbbell-stiff-leg-deadlift-540.mp4",
+  "poster": "out/dumbbell-stiff-leg-deadlift.webp"
+ },
+ {
+  "id": "barbell-deadlift",
+  "name_en": "Barbell deadlift",
+  "name_es": "Peso muerto con barra",
+  "primary": [
+   "glutes",
+   "hamstrings",
+   "lowerback"
+  ],
+  "secondary": [
+   "quads",
+   "traps",
+   "forearm",
+   "lats"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Barbell_Deadlift"
+  ],
+  "video": "out/barbell-deadlift.mp4",
+  "video_small": "out/barbell-deadlift-540.mp4",
+  "poster": "out/barbell-deadlift.webp"
+ },
+ {
+  "id": "barbell-front-squat",
+  "name_en": "Barbell front squat",
+  "name_es": "Sentadilla frontal con barra",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lowerback"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Front_Barbell_Squat"
+  ],
+  "video": "out/barbell-front-squat.mp4",
+  "video_small": "out/barbell-front-squat-540.mp4",
+  "poster": "out/barbell-front-squat.webp"
+ },
+ {
+  "id": "glute-bridge",
+  "name_en": "Glute bridge",
+  "name_es": "Puente de glúteos",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "duration": 3.6,
+  "free_exercise_db_ids": [
+   "Butt_Lift_Bridge"
+  ],
+  "video": "out/glute-bridge.mp4",
+  "video_small": "out/glute-bridge-540.mp4",
+  "poster": "out/glute-bridge.webp"
+ },
+ {
+  "id": "barbell-hip-thrust",
+  "name_en": "Barbell hip thrust",
+  "name_es": "Hip thrust con barra",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "quads"
+  ],
+  "duration": 3.8,
+  "free_exercise_db_ids": [
+   "Barbell_Hip_Thrust"
+  ],
+  "video": "out/barbell-hip-thrust.mp4",
+  "video_small": "out/barbell-hip-thrust-540.mp4",
+  "poster": "out/barbell-hip-thrust.webp"
+ },
+ {
+  "id": "lying-leg-curl",
+  "name_en": "Lying leg curl",
+  "name_es": "Curl femoral tumbado",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "duration": 3.8,
+  "free_exercise_db_ids": [
+   "Lying_Leg_Curls"
+  ],
+  "video": "out/lying-leg-curl.mp4",
+  "video_small": "out/lying-leg-curl-540.mp4",
+  "poster": "out/lying-leg-curl.webp"
+ },
+ {
+  "id": "leg-extension",
+  "name_en": "Leg extension",
+  "name_es": "Extensión de piernas en máquina",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [],
+  "duration": 3.8,
+  "free_exercise_db_ids": [
+   "Leg_Extensions"
+  ],
+  "video": "out/leg-extension.mp4",
+  "video_small": "out/leg-extension-540.mp4",
+  "poster": "out/leg-extension.webp"
+ },
+ {
+  "id": "leg-press",
+  "name_en": "Leg press",
+  "name_es": "Prensa de piernas",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Leg_Press"
+  ],
+  "video": "out/leg-press.mp4",
+  "video_small": "out/leg-press-540.mp4",
+  "poster": "out/leg-press.webp"
+ },
+ {
+  "id": "dumbbell-forward-lunge",
+  "name_en": "Dumbbell forward lunge",
+  "name_es": "Zancada al frente con mancuernas",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves",
+   "adductors"
+  ],
+  "duration": 4.4,
+  "free_exercise_db_ids": [
+   "Dumbbell_Lunges"
+  ],
+  "video": "out/dumbbell-forward-lunge.mp4",
+  "video_small": "out/dumbbell-forward-lunge-540.mp4",
+  "poster": "out/dumbbell-forward-lunge.webp"
+ },
+ {
+  "id": "barbell-romanian-deadlift",
+  "name_en": "Barbell Romanian deadlift",
+  "name_es": "Peso muerto rumano con barra",
+  "primary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "lowerback",
+   "forearm"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Romanian_Deadlift"
+  ],
+  "video": "out/barbell-romanian-deadlift.mp4",
+  "video_small": "out/barbell-romanian-deadlift-540.mp4",
+  "poster": "out/barbell-romanian-deadlift.webp"
+ },
+ {
+  "id": "dumbbell-bulgarian-split-squat",
+  "name_en": "Dumbbell Bulgarian split squat",
+  "name_es": "Sentadilla búlgara con mancuernas",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Split_Squat_with_Dumbbells"
+  ],
+  "video": "out/dumbbell-bulgarian-split-squat.mp4",
+  "video_small": "out/dumbbell-bulgarian-split-squat-540.mp4",
+  "poster": "out/dumbbell-bulgarian-split-squat.webp"
+ },
+ {
+  "id": "zercher-squat",
+  "name_en": "Zercher squat",
+  "name_es": "Sentadilla Zercher",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lowerback"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Zercher_Squats"
+  ],
+  "video": "out/zercher-squat.mp4",
+  "video_small": "out/zercher-squat-540.mp4",
+  "poster": "out/zercher-squat.webp"
+ },
+ {
+  "id": "barbell-bench-press",
+  "name_en": "Barbell bench press",
+  "name_es": "Press de banca con barra",
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Barbell_Bench_Press_-_Medium_Grip"
+  ],
+  "video": "out/barbell-bench-press.mp4",
+  "video_small": "out/barbell-bench-press-540.mp4",
+  "poster": "out/barbell-bench-press.webp"
+ },
+ {
+  "id": "dumbbell-bench-press",
+  "name_en": "Dumbbell bench press",
+  "name_es": "Press de banca con mancuernas",
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Dumbbell_Bench_Press"
+  ],
+  "video": "out/dumbbell-bench-press.mp4",
+  "video_small": "out/dumbbell-bench-press-540.mp4",
+  "poster": "out/dumbbell-bench-press.webp"
+ },
+ {
+  "id": "seated-dumbbell-shoulder-press",
+  "name_en": "Seated dumbbell shoulder press",
+  "name_es": "Press de hombros con mancuernas sentado",
+  "primary": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Dumbbell_Shoulder_Press"
+  ],
+  "video": "out/seated-dumbbell-shoulder-press.mp4",
+  "video_small": "out/seated-dumbbell-shoulder-press-540.mp4",
+  "poster": "out/seated-dumbbell-shoulder-press.webp"
+ },
+ {
+  "id": "triceps-dip",
+  "name_en": "Triceps dip",
+  "name_es": "Fondos en paralelas (tríceps)",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "frontdelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Dips_-_Triceps_Version"
+  ],
+  "video": "out/triceps-dip.mp4",
+  "video_small": "out/triceps-dip-540.mp4",
+  "poster": "out/triceps-dip.webp"
+ },
+ {
+  "id": "dumbbell-fly",
+  "name_en": "Dumbbell fly",
+  "name_es": "Aperturas con mancuernas",
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "frontdelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Dumbbell_Flyes"
+  ],
+  "video": "out/dumbbell-fly.mp4",
+  "video_small": "out/dumbbell-fly-540.mp4",
+  "poster": "out/dumbbell-fly.webp"
+ },
+ {
+  "id": "dumbbell-front-raise",
+  "name_en": "Dumbbell front raise",
+  "name_es": "Elevaciones frontales con mancuernas",
+  "primary": [
+   "frontdelt"
+  ],
+  "secondary": [
+   "sidedelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Front_Two-Dumbbell_Raise"
+  ],
+  "video": "out/dumbbell-front-raise.mp4",
+  "video_small": "out/dumbbell-front-raise-540.mp4",
+  "poster": "out/dumbbell-front-raise.webp"
+ },
+ {
+  "id": "incline-dumbbell-press",
+  "name_en": "Incline dumbbell press",
+  "name_es": "Press inclinado con mancuernas",
+  "primary": [
+   "chest",
+   "frontdelt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Incline_Dumbbell_Press"
+  ],
+  "video": "out/incline-dumbbell-press.mp4",
+  "video_small": "out/incline-dumbbell-press-540.mp4",
+  "poster": "out/incline-dumbbell-press.webp"
+ },
+ {
+  "id": "dumbbell-lateral-raise",
+  "name_en": "Dumbbell lateral raise",
+  "name_es": "Elevaciones laterales",
+  "primary": [
+   "sidedelt"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Side_Lateral_Raise"
+  ],
+  "video": "out/dumbbell-lateral-raise.mp4",
+  "video_small": "out/dumbbell-lateral-raise-540.mp4",
+  "poster": "out/dumbbell-lateral-raise.webp"
+ },
+ {
+  "id": "standing-dumbbell-triceps-extension",
+  "name_en": "Standing dumbbell triceps extension",
+  "name_es": "Extensión de tríceps por encima de la cabeza",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Standing_Dumbbell_Triceps_Extension"
+  ],
+  "video": "out/standing-dumbbell-triceps-extension.mp4",
+  "video_small": "out/standing-dumbbell-triceps-extension-540.mp4",
+  "poster": "out/standing-dumbbell-triceps-extension.webp"
+ },
+ {
+  "id": "standing-military-press",
+  "name_en": "Standing military press",
+  "name_es": "Press militar de pie",
+  "primary": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Standing_Military_Press"
+  ],
+  "video": "out/standing-military-press.mp4",
+  "video_small": "out/standing-military-press-540.mp4",
+  "poster": "out/standing-military-press.webp"
+ },
+ {
+  "id": "triceps-pushdown",
+  "name_en": "Triceps pushdown",
+  "name_es": "Extensión de tríceps en polea",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Triceps_Pushdown"
+  ],
+  "video": "out/triceps-pushdown.mp4",
+  "video_small": "out/triceps-pushdown-540.mp4",
+  "poster": "out/triceps-pushdown.webp"
+ },
+ {
+  "id": "skull-crusher",
+  "name_en": "Skull crusher (lying triceps extension)",
+  "name_es": "Rompecráneos (press francés tumbado)",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearm"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Lying_Triceps_Press"
+  ],
+  "video": "out/skull-crusher.mp4",
+  "video_small": "out/skull-crusher-540.mp4",
+  "poster": "out/skull-crusher.webp"
+ },
+ {
+  "id": "barbell-curl",
+  "name_en": "Barbell curl",
+  "name_es": "Curl de bíceps con barra",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Barbell_Curl"
+  ],
+  "video": "out/barbell-curl.mp4",
+  "video_small": "out/barbell-curl-540.mp4",
+  "poster": "out/barbell-curl.webp"
+ },
+ {
+  "id": "bent-over-barbell-row",
+  "name_en": "Bent-over barbell row",
+  "name_es": "Remo con barra inclinado",
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt",
+   "lowerback"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Bent_Over_Barbell_Row"
+  ],
+  "video": "out/bent-over-barbell-row.mp4",
+  "video_small": "out/bent-over-barbell-row-540.mp4",
+  "poster": "out/bent-over-barbell-row.webp"
+ },
+ {
+  "id": "seated-cable-row",
+  "name_en": "Seated cable row",
+  "name_es": "Remo sentado en polea",
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Seated_Cable_Rows"
+  ],
+  "video": "out/seated-cable-row.mp4",
+  "video_small": "out/seated-cable-row-540.mp4",
+  "poster": "out/seated-cable-row.webp"
+ },
+ {
+  "id": "chin-up",
+  "name_en": "Chin-up",
+  "name_es": "Dominadas supinas (chin-up)",
+  "primary": [
+   "lats",
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "traps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Chin-Up"
+  ],
+  "video": "out/chin-up.mp4",
+  "video_small": "out/chin-up-540.mp4",
+  "poster": "out/chin-up.webp"
+ },
+ {
+  "id": "crunch",
+  "name_en": "Crunch",
+  "name_es": "Crunch abdominal",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "duration": 3.4,
+  "free_exercise_db_ids": [
+   "Crunches"
+  ],
+  "video": "out/crunch.mp4",
+  "video_small": "out/crunch-540.mp4",
+  "poster": "out/crunch.webp"
+ },
+ {
+  "id": "one-arm-dumbbell-row",
+  "name_en": "One-arm dumbbell row",
+  "name_es": "Remo con mancuerna a una mano",
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "One-Arm_Dumbbell_Row"
+  ],
+  "video": "out/one-arm-dumbbell-row.mp4",
+  "video_small": "out/one-arm-dumbbell-row-540.mp4",
+  "poster": "out/one-arm-dumbbell-row.webp"
+ },
+ {
+  "id": "face-pull",
+  "name_en": "Face pull",
+  "name_es": "Face pull en polea",
+  "primary": [
+   "reardelt",
+   "traps"
+  ],
+  "secondary": [
+   "sidedelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Face_Pull"
+  ],
+  "video": "out/face-pull.mp4",
+  "video_small": "out/face-pull-540.mp4",
+  "poster": "out/face-pull.webp"
+ },
+ {
+  "id": "hammer-curl",
+  "name_en": "Hammer curl",
+  "name_es": "Curl martillo",
+  "primary": [
+   "biceps",
+   "brachioradialis"
+  ],
+  "secondary": [],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Hammer_Curls"
+  ],
+  "video": "out/hammer-curl.mp4",
+  "video_small": "out/hammer-curl-540.mp4",
+  "poster": "out/hammer-curl.webp"
+ },
+ {
+  "id": "hanging-leg-raise",
+  "name_en": "Hanging leg raise",
+  "name_es": "Elevación de piernas colgado",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hipflexors",
+   "obliques"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Hanging_Leg_Raise"
+  ],
+  "video": "out/hanging-leg-raise.mp4",
+  "video_small": "out/hanging-leg-raise-540.mp4",
+  "poster": "out/hanging-leg-raise.webp"
+ },
+ {
+  "id": "lying-leg-raise",
+  "name_en": "Lying leg raise",
+  "name_es": "Elevación de piernas tumbado en banco",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hipflexors"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Flat_Bench_Lying_Leg_Raise"
+  ],
+  "video": "out/lying-leg-raise.mp4",
+  "video_small": "out/lying-leg-raise-540.mp4",
+  "poster": "out/lying-leg-raise.webp"
+ },
+ {
+  "id": "plank",
+  "name_en": "Plank",
+  "name_es": "Plancha",
+  "primary": [
+   "abs",
+   "obliques"
+  ],
+  "secondary": [],
+  "duration": 3,
+  "free_exercise_db_ids": [
+   "Plank"
+  ],
+  "video": "out/plank.mp4",
+  "video_small": "out/plank-540.mp4",
+  "poster": "out/plank.webp"
+ },
+ {
+  "id": "wide-grip-lat-pulldown",
+  "name_en": "Wide-grip lat pulldown",
+  "name_es": "Jalón al pecho agarre ancho",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt",
+   "traps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Wide-Grip_Lat_Pulldown"
+  ],
+  "video": "out/wide-grip-lat-pulldown.mp4",
+  "video_small": "out/wide-grip-lat-pulldown-540.mp4",
+  "poster": "out/wide-grip-lat-pulldown.webp"
+ },
+ {
+  "id": "pull-up",
+  "name_en": "Pull-up",
+  "name_es": "Dominadas (agarre prono)",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt",
+   "traps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Pullups"
+  ],
+  "video": "out/pull-up.mp4",
+  "video_small": "out/pull-up-540.mp4",
+  "poster": "out/pull-up.webp"
+ },
+ {
+  "id": "incline-reverse-fly",
+  "name_en": "Incline reverse fly",
+  "name_es": "Pájaros en banco inclinado",
+  "primary": [
+   "reardelt"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Reverse_Flyes"
+  ],
+  "video": "out/incline-reverse-fly.mp4",
+  "video_small": "out/incline-reverse-fly-540.mp4",
+  "poster": "out/incline-reverse-fly.webp"
+ },
+ {
+  "id": "dumbbell-shrug",
+  "name_en": "Dumbbell shrug",
+  "name_es": "Encogimientos con mancuernas",
+  "primary": [
+   "traps"
+  ],
+  "secondary": [],
+  "duration": 3.2,
+  "free_exercise_db_ids": [
+   "Dumbbell_Shrug"
+  ],
+  "video": "out/dumbbell-shrug.mp4",
+  "video_small": "out/dumbbell-shrug-540.mp4",
+  "poster": "out/dumbbell-shrug.webp"
+ },
+ {
+  "id": "russian-twist",
+  "name_en": "Russian twist",
+  "name_es": "Giro ruso",
+  "primary": [
+   "obliques",
+   "abs"
+  ],
+  "secondary": [
+   "hipflexors"
+  ],
+  "duration": 3.6,
+  "free_exercise_db_ids": [
+   "Russian_Twist"
+  ],
+  "video": "out/russian-twist.mp4",
+  "video_small": "out/russian-twist-540.mp4",
+  "poster": "out/russian-twist.webp"
+ }
+]

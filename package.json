@@ -1,0 +1,8 @@
+{
+  "name": "free-exercise-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free 3D exercise animations, public domain (CC0)",
+  "license": "CC0-1.0",
+  "dependencies": { "three": "^0.187.0" }
+}

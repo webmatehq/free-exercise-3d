@@ -1,0 +1,99 @@
+# Guía de técnica (base de las animaciones)
+
+Los ángulos son de flexión: 0° = articulación recta.
+"Decisión propia" = valor elegido por nosotros dentro de lo que dicen las fuentes.
+
+## Sentadilla con barra
+| Punto | Valor usado | Fuente |
+|---|---|---|
+| Barra | Sobre el trapecio, detrás del cuello; manos más abiertas que los hombros | ACE, Human Kinetics |
+| Pies | Talones al ancho de hombros, puntas 10–20° hacia fuera, talones siempre apoyados | Myer 2014 (hasta 10°), Human Kinetics ("ligeramente") |
+| Profundidad | Cadera a la altura de la rodilla o un poco más abajo | ACE, UNMC, Human Kinetics |
+| Rodilla abajo | ~125° (medido: ~125–129°) | PMC11565377 |
+| Tronco | Paralelo a la tibia, columna neutra, pecho arriba | Myer 2014 (PMC4262933) |
+| Cabeza | Neutra, mirada al frente | Myer 2014 |
+| Barra vista de lado | Sobre el centro del pie | Decisión propia (equilibrio) |
+| Músculos | Principales: cuádriceps, glúteos. Secundarios: isquios, lumbares (Human Kinetics); aductores (decisión propia) | Human Kinetics |
+
+## Curl de bíceps con mancuernas, de pie
+| Punto | Valor usado | Fuente |
+|---|---|---|
+| Inicio | Brazos extendidos a los lados, palmas hacia el cuerpo | ACE (variante con giro) |
+| Giro | Palmas hacia arriba antes de que el antebrazo llegue a horizontal | ACE |
+| Codo | Pegado al cuerpo, sin adelantarse; muñeca recta | ACE |
+| Recorrido | ~10° a ~130° | Decisión propia |
+| Tronco | Quieto, sin arquear la espalda | ACE |
+| Músculos | Principal: bíceps/braquial. Secundario: antebrazo (braquiorradial) | PMC6047503 |
+
+## Flexiones
+| Punto | Valor usado | Fuente |
+|---|---|---|
+| Manos | Bajo los hombros, un poco más abiertas | ACE, PMC9121296 |
+| Cuerpo | Línea recta de cabeza a talones, sin hundir ni subir la cadera | ACE, NASM |
+| Codos | ~45° respecto al torso; a 90° el omóplato queda en peor posición | PMC3867095 (90°), guías de entrenadores (45°) |
+| Profundidad | Codo a 90° o más, pecho cerca del suelo | PMC9121296, NASM, Human Kinetics |
+| Pies | Tobillos flexionados, apoyo en los dedos | ACE |
+| Músculos | Principal: pectoral. Secundarios: tríceps, deltoides anterior | NASM |
+
+## Los otros 42 ejercicios
+FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n de la biblioteca de ACE.
+
+| Ejercicio | Técnica usada | Fuentes | Decisión propia o diferencia |
+|---|---|---|---|
+| Sentadilla sin peso | Cadera por debajo de la rodilla (~122° de rodilla), talones apoyados, brazos al frente para equilibrar | FEDB, ACE 135 | Altura de los brazos |
+| Sentadilla frontal | Barra sobre los deltoides delanteros, brazos cruzados, codos altos, tronco más vertical que en la trasera | FEDB, ACE 22 | Barra sobre el centro del pie |
+| Sentadilla Zercher | Barra en el pliegue de los codos, manos juntas delante del pecho, tronco erguido | FEDB | Rodilla a ~116° |
+| Peso muerto | Barra pegada a la espinilla, espalda plana, termina de pie con piernas rectas | FEDB, ACE 6 | Agarre prono en las dos manos (ACE usa mixto); barra casi vertical; tronco a 66° de la vertical al salir |
+| Peso muerto rumano | Rodilla casi fija (~25°), espinilla vertical, cadera atrás, barra junto a la pierna | FEDB | Baja hasta debajo de la rodilla |
+| Peso muerto piernas rígidas | Rodillas casi rectas y sin moverse, mancuernas sobre los pies | FEDB | Tronco a 76° |
+| Zancada al frente | Espinilla delantera vertical, tronco erguido, vuelve a la posición inicial | FEDB, ACE 94 | Paso de 80 cm (FEDB dice ~60); rodilla trasera sin tocar el suelo |
+| Sentadilla búlgara | Pie trasero en el banco, rodilla delantera sin pasar la punta | FEDB | Tronco 6–16° hacia delante |
+| Hip thrust | Omóplatos en el borde del banco, barra sobre la cadera, extensión completa con espinilla vertical | FEDB | Rodilla a ~93° arriba |
+| Puente de glúteos | Pies al ancho de la cadera, línea recta de hombros a rodillas, sin arquear la espalda | FEDB, ACE 49 y 66 | — |
+| Prensa | Rodilla a ~90–97° abajo, sin bloquear arriba, cadera pegada al asiento | FEDB, ACE 154 | Máquina de 45° |
+| Extensión de piernas | De 90° a casi recta, rodillo justo encima del pie | FEDB | — |
+| Curl femoral tumbado | Muslos apoyados, flexiona todo lo posible sin levantar la cadera | FEDB, ACE 131 | Llega a ~112° |
+| Elevación de talones | Punta del pie en un bloque, talón baja por debajo y sube al máximo | FEDB | Bloque de 7 cm |
+| Press de banca | Barra al centro del pecho, antebrazo vertical, baja más lento de lo que sube | FEDB, ACE 11/19 | Agarre de 58 cm entre manos; codos a ~64° del tronco |
+| Press de banca con mancuernas | Palmas hacia los pies, codo ~90° o algo más abajo | FEDB, ACE 19 | — |
+| Press inclinado | Mancuernas a los lados del pecho alto, se cierran sin chocar | FEDB, ACE 25 | Banco a ~38°: ACE propone 45–60° |
+| Aperturas | Codo ligeramente flexionado y fijo, arco amplio, palmas enfrentadas, baja hasta la altura del hombro | FEDB, ACE 21 | Codo fijo en 24° |
+| Press militar | De la clavícula a brazos extendidos, agarre más ancho que los hombros | FEDB | La barra pasa por delante de la cara y termina sobre los hombros |
+| Press de hombros sentado | Palmas al frente, sube hasta que casi se juntan, espalda en el respaldo | FEDB, ACE 186 | — |
+| Elevaciones laterales | Codo poco flexionado, hasta brazos paralelos al suelo | FEDB, ACE 26 | Brazos ~13° por delante del cuerpo; mano neutra (las fuentes no coinciden en la rotación) |
+| Elevaciones frontales | Palmas hacia abajo, hasta un poco por encima de la horizontal | FEDB, ACE 54 | — |
+| Fondos para tríceps | Tronco casi vertical, codos cerca del cuerpo | FEDB, PMC9659300 | Codo a ~105° abajo (FEDB: 90°) |
+| Extensión en polea | Brazo pegado al cuerpo y quieto, solo se mueve el antebrazo, ligera inclinación | FEDB, ACE 185 y 3 | — |
+| Extensión sobre la cabeza | Brazos verticales junto a la cabeza, solo se mueve el antebrazo | FEDB, ACE 74 | No bloquea del todo arriba |
+| Rompecráneos (skull crusher) | Brazos verticales y quietos, solo se mueve el antebrazo, la barra baja a la frente | FEDB (Lying Triceps Press), ACE 36 | Barra recta; la variante que baja detrás de la cabeza no está incluida |
+| Dominadas | Agarre prono ancho, torso atrás, barra hacia el pecho alto | FEDB | Torso a 24° (FEDB: ~30°) |
+| Chin-up | Palmas hacia ti, agarre estrecho, torso casi recto, cabeza a la altura de la barra | FEDB | — |
+| Jalón al pecho | Agarre ancho, torso atrás fijo (máx. 30°), barra al pecho alto, sin balanceo | FEDB, ACE 158 | Torso a 20° |
+| Remo con barra | Espalda recta, codos cerca, barra al abdomen | FEDB, ACE 12 | Tronco a 70° de la vertical |
+| Remo a una mano | Rodilla y mano en el banco, espalda plana, sin girar el tronco | FEDB, ACE 126 | — |
+| Remo en polea | Rodillas algo flexionadas, espalda recta, agarre en V al abdomen | FEDB, ACE 48 | Tronco se mueve ±6° |
+| Face pull | Polea alta, manos hacia la parte alta del pecho separándose, codos atrás, brazos casi paralelos al suelo | FEDB (que la lleva a la cara) | Final en el pecho alto, no en la cara, decisión propia; agarre con palmas abajo |
+| Pájaros en banco inclinado | Pecho en el banco, codo algo flexionado, hasta la altura de los hombros | FEDB, ACE 34 | Banco a 42° del suelo: ACE propone 45–60° |
+| Encogimientos | Solo suben los hombros, brazos rectos, sin rotar | FEDB, ACE 75 y 72 | Recorrido de ~9 cm |
+| Curl con barra | Agarre al ancho de hombros, brazo quieto, barra a la altura del hombro | FEDB | — |
+| Curl martillo | Palmas enfrentadas todo el recorrido, codo quieto | FEDB, ACE 10 | — |
+| Plancha | Codos bajo los hombros, cuerpo en línea recta, palmas abajo | FEDB, ACE 32 | La animación solo muestra una respiración leve |
+| Crunch | Zona lumbar en el suelo, suben cabeza y omóplatos | FEDB, ACE 52 | Los hombros suben ~13 cm (FEDB: ~10) |
+| Elevación de piernas tumbado | Piernas casi rectas, de horizontal a vertical, manos en el banco | FEDB | — |
+| Giro ruso | Tronco y muslos en V, brazos extendidos, giro a ambos lados | FEDB | Pies apoyados; giro de ~42° |
+| Elevación de piernas colgado | Piernas hasta 90°, pelvis rota un poco hacia atrás, sin balanceo | FEDB | — |
+
+Los músculos marcados parten de los que indica FEDB, con ajustes propios donde no tenemos ese músculo dibujado (por ejemplo, la zona media de la espalda se marca como trapecio).
+
+**Pendiente:** ninguna animación ha sido revisada por un entrenador.
+
+## Enlaces
+- ACE: [sentadilla](https://www.acefitness.org/resources/everyone/exercise-library/11/back-squat/), [curl](https://www.acefitness.org/resources/everyone/exercise-library/44/seated-dumbbell-bicep-curl/) (versión sentada), [flexión](https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/)
+- [Human Kinetics: sentadilla](https://us.humankinetics.com/blogs/strength-conditioning-fitness/squat-technique), [flexión](https://us.humankinetics.com/blogs/excerpt/proper-push-up-form)
+- [NASM: flexión](https://blog.nasm.org/nasm-guide-to-push-ups/form-and-technique), [UNMC: sentadilla](https://www.unmc.edu/cfhl/_documents/back_squat_transcript.txt)
+- [free-exercise-db](https://github.com/yuhonas/free-exercise-db). Fichas ACE: `acefitness.org/resources/everyone/exercise-library/<n>/`
+- Estudios: [PMC9659300](https://pmc.ncbi.nlm.nih.gov/articles/PMC9659300/) (fondos), [PMC11565377](https://pmc.ncbi.nlm.nih.gov/articles/PMC11565377/), [PMC4262933](https://pmc.ncbi.nlm.nih.gov/articles/PMC4262933/), [PMC3867095](https://pmc.ncbi.nlm.nih.gov/articles/PMC3867095/), [PMC9121296](https://pmc.ncbi.nlm.nih.gov/articles/PMC9121296/), [PMC6047503](https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/)
+
+## Origen y licencias
+- Cuerpo: modelo base de [MakeHuman](https://github.com/makehumancommunity/makehuman), recursos en CC0 1.0. Cabeza, músculos, equipo y movimientos: propios.
+- Motor de render: three.js (MIT).
