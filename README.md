@@ -1,8 +1,8 @@
 # free-exercise-3d
 
-56 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
+62 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
 
-*56 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
+*62 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
 
 ![Preview of all the animations](preview.webp)
 
@@ -115,6 +115,16 @@ Click an image to open its video.
 <td align="center" width="25%"><a href="out/sumo-deadlift.mp4"><img src="out/sumo-deadlift.webp" width="200" alt="Sumo deadlift"></a><br><b>Sumo deadlift</b><br>Peso muerto sumo</td>
 <td align="center" width="25%"><a href="out/underhand-lat-pulldown.mp4"><img src="out/underhand-lat-pulldown.webp" width="200" alt="Underhand lat pulldown"></a><br><b>Underhand lat pulldown</b><br>Jalón al pecho agarre supino</td>
 </tr>
+<tr>
+<td align="center" width="25%"><a href="out/close-grip-push-up.mp4"><img src="out/close-grip-push-up.webp" width="200" alt="Close-grip push-up"></a><br><b>Close-grip push-up</b><br>Flexiones con agarre cerrado</td>
+<td align="center" width="25%"><a href="out/dumbbell-squat.mp4"><img src="out/dumbbell-squat.webp" width="200" alt="Dumbbell squat"></a><br><b>Dumbbell squat</b><br>Sentadilla con mancuernas</td>
+<td align="center" width="25%"><a href="out/reverse-barbell-curl.mp4"><img src="out/reverse-barbell-curl.webp" width="200" alt="Reverse barbell curl"></a><br><b>Reverse barbell curl</b><br>Curl inverso con barra</td>
+<td align="center" width="25%"><a href="out/straight-arm-pulldown.mp4"><img src="out/straight-arm-pulldown.webp" width="200" alt="Straight-arm pulldown"></a><br><b>Straight-arm pulldown</b><br>Pullover en polea con brazos rectos</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/superman.mp4"><img src="out/superman.webp" width="200" alt="Superman"></a><br><b>Superman</b><br>Superman</td>
+<td align="center" width="25%"><a href="out/barbell-upright-row.mp4"><img src="out/barbell-upright-row.webp" width="200" alt="Barbell upright row"></a><br><b>Barbell upright row</b><br>Remo al mentón con barra</td>
+</tr>
 </table>
 
 ## Make your own
@@ -138,7 +148,7 @@ Everything in this repository is released under [CC0 1.0](LICENSE). The body com
 
 ## En español
 
-56 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
+62 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
 
 - **Videos:** en [`out/`](out), cada ejercicio tiene un video de 1080 px, otro de 540 px para móvil y una imagen fija.
 - **Lista:** [`catalog.json`](catalog.json) tiene los nombres en español e inglés, los músculos y la duración.

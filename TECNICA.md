@@ -35,7 +35,7 @@ Los ángulos son de flexión: 0° = articulación recta.
 | Pies | Tobillos flexionados, apoyo en los dedos | ACE |
 | Músculos | Principal: pectoral. Secundarios: tríceps, deltoides anterior | NASM |
 
-## Los otros 53 ejercicios
+## Los otros 59 ejercicios
 FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n de la biblioteca de ACE.
 
 | Ejercicio | Técnica usada | Fuentes | Decisión propia o diferencia |
@@ -93,6 +93,12 @@ FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n d
 | Elevación de piernas tumbado | Piernas casi rectas, de horizontal a vertical, manos en el banco | FEDB | — |
 | Giro ruso | Tronco y muslos en V, brazos extendidos, giro a ambos lados | FEDB | Pies apoyados; giro de ~42° |
 | Elevación de piernas colgado | Piernas hasta 90°, pelvis rota un poco hacia atrás, sin balanceo | FEDB | — |
+| Curl inverso con barra | Agarre prono (palmas hacia abajo) al ancho de hombros, codos pegados, sube hasta ~125° | FEDB | Recorrido algo menor que el curl normal |
+| Remo al mentón con barra | Agarre prono algo más cerrado que los hombros, la barra sube pegada al cuerpo hasta el pecho, codos por encima de las manos | FEDB | Codos a la altura del hombro como máximo; barra hasta el pecho, no hasta la barbilla |
+| Flexiones con agarre cerrado | Manos juntas bajo el pecho, codos pegados al cuerpo, cuerpo recto | FEDB | Misma profundidad que la flexión normal |
+| Pullover en polea con brazos rectos | De pie, tronco inclinado ~22°, brazos casi rectos bajan la barra desde la altura de la cabeza hasta los muslos | FEDB | Codo con una flexión pequeña y fija |
+| Sentadilla con mancuernas | Mancuernas colgando a los lados, talones apoyados, rodilla hasta ~108° | FEDB | Profundidad algo menor que la sentadilla con barra para que las mancuernas no toquen el suelo |
+| Superman | Boca abajo, se elevan a la vez pecho, brazos estirados al frente y piernas, pausa arriba | FEDB | Brazos un poco abiertos en Y |
 
 Los músculos marcados parten de los que indica FEDB, con ajustes propios donde no tenemos ese músculo dibujado (por ejemplo, la zona media de la espalda se marca como trapecio).
 

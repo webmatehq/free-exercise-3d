@@ -28,7 +28,7 @@ export const deadlift={name:'barbell-deadlift',fedb:['Barbell_Deadlift'],es:'Pes
 
 export const rdl={name:'barbell-romanian-deadlift',fedb:['Romanian_Deadlift'],es:'Peso muerto rumano con barra',en:'Barbell Romanian deadlift',tempo:TD,duration:4,primary:['hamstrings','glutes'],secondary:['lowerback','forearm'],gear:['barbell'],
   camera:{az:118,el:8,d:4.8,at:[0,.84,-.02]},
-  pose(b,t,P){const p=rep(t,this.tempo),i={lean:lerp(1,72,p)};body(b,hipFrom(b,{shin:lerp(2,3,p),knee:lerp(5,24,p)}),i.lean,{spine:-3,neck:lerp(1,-9,p),headq:lerp(0,-9,p),scap:10,shrug:-5});flat(b,-.03,.115,6,i);const at=pullBar(b,P,{x:.245,info:i});P.barbell.position.copy(at).setX(0);i.barY=at.y;i.barZ=at.z;return{p,...i}}};
+  pose(b,t,P){const p=rep(t,this.tempo),i={lean:lerp(1,72,p)};body(b,hipFrom(b,{shin:lerp(2,3,p),knee:lerp(5,24,p)}),i.lean,{spine:-3,neck:lerp(1,-9,p),headq:lerp(0,-9,p),scap:10,shrug:-5});flat(b,-.03,.115,6,i);const at=pullBar(b,P,{x:.245,info:i,gap:.128});P.barbell.position.copy(at).setX(0);i.barY=at.y;i.barZ=at.z;return{p,...i}}};
 
 export const db_sldl={name:'dumbbell-stiff-leg-deadlift',fedb:['Stiff-Legged_Dumbbell_Deadlift'],es:'Peso muerto piernas rígidas con mancuernas',en:'Dumbbell stiff-leg deadlift',tempo:TD,duration:4,primary:['hamstrings','glutes'],secondary:['lowerback'],gear:['dumbbell:L','dumbbell:R'],
   camera:{az:118,el:8,d:4.6,at:[0,.84,-.02]},
@@ -51,7 +51,7 @@ export const hip_thrust={name:'barbell-hip-thrust',fedb:['Barbell_Hip_Thrust'],e
   pads:[{o:V(0,.40,-.50),u:X,n:up,len:1.1,w:.32}],camera:{az:60,el:10,d:4.7,at:[0,.42,.0]},
   pose(b,t,P){const p=rep(t,this.tempo),lean=lerp(-52,-91,p),i={lean},piv=V(0,.405,-.385),rest=V(0,1.315,-.075);const h=b.leg.L.H.clone().setX(0).sub(rest).applyAxisAngle(X,lean*R).add(piv);body(b,h,lean,{spine:lerp(3,0,p),neck:lerp(6,14,p),headq:lerp(6,14,p),scap:4});
     for(const s of SIDES){const g=sg(s),r=b.solveLeg(s,V(g*.15,b.leg.L.A.y,.425),rot(Y,g*12),n3(g*.12,1,.5));b.toes(s);i['knee'+s]=r.flex;i['lg'+s]=r.short}i.hipY=h.y;
-    const bar=b.world('root',V(0,1.0,.164));both(b,0,(s,g)=>grip(b,s,bar.clone().add(V(g*.335,0,0)),X,n3(0,-.6,.5),n3(g*.7,-.4,-.4)),i);P.barbell.position.copy(bar);return{p,...i}}};
+    const bar=b.world('root',V(0,1.05,.180));both(b,0,(s,g)=>grip(b,s,bar.clone().add(V(g*.335,0,0)),X,n3(0,-.6,.5),n3(g*.7,-.4,-.4)),i);P.barbell.position.copy(bar);return{p,...i}}};
 
 export const glute_bridge={name:'glute-bridge',fedb:['Butt_Lift_Bridge'],es:'Puente de glúteos',en:'Glute bridge',tempo:[1.1,.6,1.5,.4],duration:3.6,primary:['glutes'],secondary:['hamstrings'],gear:['mat'],camera:{az:62,el:11,d:4.9,at:[0,.28,.0]},
   pose(b,t){b.floor=.012;const p=rep(t,this.tempo),lean=lerp(-90,-117,p),i={lean},piv=V(0,.094,-.50),rest=V(0,1.455,-.004);const h=b.leg.L.H.clone().setX(0).sub(rest).applyAxisAngle(X,lean*R).add(piv);h.y=Math.max(h.y,.097);body(b,h,lean,{upper:lerp(0,9,p),neck:lerp(2,14,p),headq:lerp(2,5,p),scap:0});

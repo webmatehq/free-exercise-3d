@@ -1056,5 +1056,122 @@
   "video": "out/underhand-lat-pulldown.mp4",
   "video_small": "out/underhand-lat-pulldown-540.mp4",
   "poster": "out/underhand-lat-pulldown.webp"
+ },
+ {
+  "id": "close-grip-push-up",
+  "name_en": "Close-grip push-up",
+  "name_es": "Flexiones con agarre cerrado",
+  "primary": [
+   "triceps",
+   "chest"
+  ],
+  "secondary": [
+   "frontdelt"
+  ],
+  "duration": 3.6,
+  "free_exercise_db_ids": [
+   "Push-Ups_-_Close_Triceps_Position"
+  ],
+  "video": "out/close-grip-push-up.mp4",
+  "video_small": "out/close-grip-push-up-540.mp4",
+  "poster": "out/close-grip-push-up.webp"
+ },
+ {
+  "id": "dumbbell-squat",
+  "name_en": "Dumbbell squat",
+  "name_es": "Sentadilla con mancuernas",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Dumbbell_Squat"
+  ],
+  "video": "out/dumbbell-squat.mp4",
+  "video_small": "out/dumbbell-squat-540.mp4",
+  "poster": "out/dumbbell-squat.webp"
+ },
+ {
+  "id": "reverse-barbell-curl",
+  "name_en": "Reverse barbell curl",
+  "name_es": "Curl inverso con barra",
+  "primary": [
+   "brachioradialis",
+   "biceps"
+  ],
+  "secondary": [
+   "forearm"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Reverse_Barbell_Curl"
+  ],
+  "video": "out/reverse-barbell-curl.mp4",
+  "video_small": "out/reverse-barbell-curl-540.mp4",
+  "poster": "out/reverse-barbell-curl.webp"
+ },
+ {
+  "id": "straight-arm-pulldown",
+  "name_en": "Straight-arm pulldown",
+  "name_es": "Pullover en polea con brazos rectos",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "triceps",
+   "reardelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Straight-Arm_Pulldown"
+  ],
+  "video": "out/straight-arm-pulldown.mp4",
+  "video_small": "out/straight-arm-pulldown-540.mp4",
+  "poster": "out/straight-arm-pulldown.webp"
+ },
+ {
+  "id": "superman",
+  "name_en": "Superman",
+  "name_es": "Superman",
+  "primary": [
+   "lowerback",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "reardelt"
+  ],
+  "duration": 3.6,
+  "free_exercise_db_ids": [
+   "Superman"
+  ],
+  "video": "out/superman.mp4",
+  "video_small": "out/superman-540.mp4",
+  "poster": "out/superman.webp"
+ },
+ {
+  "id": "barbell-upright-row",
+  "name_en": "Barbell upright row",
+  "name_es": "Remo al mentón con barra",
+  "primary": [
+   "sidedelt",
+   "traps"
+  ],
+  "secondary": [
+   "frontdelt",
+   "biceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Upright_Barbell_Row"
+  ],
+  "video": "out/barbell-upright-row.mp4",
+  "video_small": "out/barbell-upright-row-540.mp4",
+  "poster": "out/barbell-upright-row.webp"
  }
 ]
