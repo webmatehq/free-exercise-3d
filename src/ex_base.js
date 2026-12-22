@@ -48,7 +48,7 @@ export const pushup={name:'push-up',tempo:[1.7,.2,1.2,.5],duration:3.6,primary:[
   pose(b,t,props){b.floor=.012;const p=rep(t,this.tempo);const A=b.arm.L,L=b.leg.L,G=.012;
     // body is one rigid line turning about the balls of the feet
     const ball=V(0,G+.035,-.86),root=b.R('root');
-    const ang=lerp(this.top??19.2,this.bot??5.5,p); // line above horizontal
+    const ang=lerp(this.top??18.6,this.bot??5.5,p); // line above horizontal
     const lean=90-ang,q=rot(X,lean);
     const footLen=.118; // ankle to ball
     const ank=ball.clone().add(V(0,Math.cos((ang*.35)*R)*footLen,-Math.sin((ang*.35+8)*R)*footLen));

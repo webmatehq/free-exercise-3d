@@ -9,7 +9,10 @@ def tgt(n,w):
     for l in open(f'vendor-mh/{n}.target'):
         if l[0] in '#\n':continue
         a=l.split();V[int(a[0])]+=w*np.array([float(x) for x in a[1:4]])
-tgt('caucasian-male-young',1);tgt('universal-male-young-maxmuscle-averageweight',.75);tgt('male-young-maxmuscle-averageweight-idealproportions',.8)
+import os;LEAN=os.environ.get('BODY')!='classic'
+tgt('caucasian-male-young',1)
+if LEAN:tgt('universal-male-young-maxmuscle-minweight',1);tgt('male-young-maxmuscle-averageweight-idealproportions',.8)
+else:tgt('universal-male-young-maxmuscle-averageweight',.75);tgt('male-young-maxmuscle-averageweight-idealproportions',.8)
 S=json.load(open('vendor-mh/default.mhskel'));W=json.load(open('vendor-mh/default_weights.mhw'))['weights']
 J={k:V[v].mean(0) for k,v in S['joints'].items()}
 used=sorted({i for f in F for i in f}); ys=V[used][:,1]; y0=ys.min(); s=1.78/(ys.max()-y0)
@@ -63,5 +66,5 @@ used=sorted({i for f in F for i in f});m={i:k for k,i in enumerate(used)}
 out=dict(bones=bones,v=P[used].round(5).ravel().tolist(),f=[[m[i] for i in f] for f in F],
  w=[[[b,round(x/sum(w[i].values()),4)] for b,x in sorted(w[i].items(),key=lambda t:-t[1])[:6]] for i in used],
  hv=hp.round(5).ravel().tolist(),hf=hf)
-json.dump(out,open('src/body.json','w'))
+json.dump(out,open('src/body.json' if LEAN else 'src/body-classic.json','w'))
 print(len(used),len(F),'quads only',all(len(f)==4 for f in F))

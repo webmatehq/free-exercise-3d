@@ -9,7 +9,7 @@ def open_kit(p):
     srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),H);threading.Thread(target=srv.serve_forever,daemon=True).start()
     b=p.chromium.launch(channel='chrome',headless=True,args=['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']);pg=b.new_page(viewport=dict(width=1080,height=1080))
     pg.on('console',lambda m:print('JS',m.text) if m.type in('error','warning') and 'GPU stall' not in m.text else None);pg.on('pageerror',lambda e:print('ERR',e))
-    pg.goto(f'http://127.0.0.1:{srv.server_port}/index.html');pg.wait_for_function('window.ready',timeout=60000);return b,pg
+    pg.goto(f'http://127.0.0.1:{srv.server_port}/index.html'+(('?look='+__import__('os').environ['LOOK']) if __import__('os').environ.get('LOOK') else ''));pg.wait_for_function('window.ready',timeout=60000);return b,pg
 def grab(pg,q=None):
     d=pg.evaluate("document.querySelector('canvas').toDataURL('image/png')");return Image.open(io.BytesIO(base64.b64decode(d.split(',')[1]))).convert('RGB')
 if __name__=='__main__':

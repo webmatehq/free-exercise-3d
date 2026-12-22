@@ -183,11 +183,11 @@ export class Body{
       s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nattribute float aFib,aEdge,aPri,aSec;varying float vF,vE,vP,vS;').replace('#include <begin_vertex>','#include <begin_vertex>\nvF=aFib;vE=aEdge;vP=aPri;vS=aSec;');
       s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nvarying float vF,vE,vP,vS;uniform vec3 uP,uS;')
       .replace('#include <color_fragment>',`#include <color_fragment>
-        float p_=smoothstep(.0,.10,vP),s_=smoothstep(.0,.10,vS)*(1.-p_);
+        float p_=smoothstep(G0,GW,vP),s_=smoothstep(G0,GW,vS)*(1.-p_);
         float st=.5+.5*sin(vF*34.);float ins=smoothstep(.05,.3,vE);
         diffuseColor.rgb=mix(diffuseColor.rgb,uS,s_*.85);diffuseColor.rgb=mix(diffuseColor.rgb,uP,p_*.95);
         float gr=1.-smoothstep(.0,.13,abs(vE-.02));
-        diffuseColor.rgb*=1.-.20*gr;diffuseColor.rgb*=1.-(.05+.13*max(p_,s_))*st*ins;`)};
+        diffuseColor.rgb*=1.-GR*gr;diffuseColor.rgb*=1.-(ST+.13*max(p_,s_))*st*ins;`.replace(/G0/g,(c.glow?-.75:0).toFixed(2)).replace(/GW/g,(c.glow?.25:.10).toFixed(2)).replace(/GR/g,(c.glow?.14:.20).toFixed(2)).replace(/ST/g,(c.glow?.10:.05).toFixed(2)))};
     return m}
 }
 // seg: limb-cylinder coordinates (t along bone, a = angle, 0 front / 90 outside / 180 back). Otherwise torso ellipse seen from front (side 1) or back (-1).

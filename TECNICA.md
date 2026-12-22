@@ -107,4 +107,5 @@ Los músculos marcados parten de los que indica FEDB, con ajustes propios donde 
 
 ## Origen y licencias
 - Cuerpo: modelo base de [MakeHuman](https://github.com/makehumancommunity/makehuman), recursos en CC0 1.0. Cabeza, músculos, equipo y movimientos: propios.
+- Desde diciembre de 2026 el cuerpo usa el target CC0 `universal-male-young-maxmuscle-minweight` (más músculo, menos grasa) y el equipo va en el mismo gris que el cuerpo. El cuerpo anterior sigue en `src/body-classic.json`: se ve con `LOOK=classic` (o `index.html?look=classic`) y se genera con `BODY=classic python src/prep.py`.
 - Motor de render: three.js (MIT).

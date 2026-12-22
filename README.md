@@ -128,7 +128,7 @@ python render.py pushup         # one exercise, by its key in src/
 python render.py               # all of them
 ```
 
-The exercises are in `src/ex_*.js`. `check.py` looks for jumps and bad loops in every frame, and `clip.py` finds bars or dumbbells that go into the body.
+The exercises are in `src/ex_*.js`. `check.py` looks for jumps and bad loops in every frame, and `clip.py` finds bars or dumbbells that go into the body. The previous, rounder body is kept in `src/body-classic.json`; run any tool with `LOOK=classic` to use it.
 
 ## License
 
