@@ -35,7 +35,7 @@ Los ángulos son de flexión: 0° = articulación recta.
 | Pies | Tobillos flexionados, apoyo en los dedos | ACE |
 | Músculos | Principal: pectoral. Secundarios: tríceps, deltoides anterior | NASM |
 
-## Los otros 66 ejercicios
+## Los otros 71 ejercicios
 FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n de la biblioteca de ACE.
 
 | Ejercicio | Técnica usada | Fuentes | Decisión propia o diferencia |
@@ -106,6 +106,11 @@ FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n d
 | Peso muerto a una pierna con mancuerna | Bisagra de cadera sobre una pierna, la otra se eleva en línea con el tronco, espalda neutra | FEDB (versión con pesa rusa) | Mancuerna en la mano contraria a la pierna de apoyo |
 | Curl concentrado | Sentado, tronco inclinado, brazo colgando junto a la pierna, codo quieto | FEDB | La otra mano se apoya en la rodilla |
 | Press de hombros de pie con mancuernas | De pie, mancuernas desde la altura de los hombros hasta arriba con los brazos casi rectos | FEDB | Igual que la versión sentada |
+| Press Arnold con mancuernas | Sentado, mancuernas delante de los hombros con las palmas hacia ti; los codos se abren, las palmas giran hacia delante y se empuja hacia arriba | FEDB | Giro de las palmas pasando por neutro |
+| Sentadilla goblet | Una mancuerna vertical sujeta por la cabeza superior contra el pecho, tronco erguido, codos por dentro de las rodillas | FEDB | Bajada hasta ~108° de rodilla |
+| Subida al banco con mancuernas | Un pie en el banco, se empuja con esa pierna hasta quedar de pie encima y se baja controlado | FEDB | Banco plano de 43 cm como cajón |
+| Patada de glúteo en cuadrupedia | A cuatro patas, rodilla doblada a 90°, el talón sube hacia el techo hasta que el muslo pasa la línea de la espalda | FEDB | Solo una pierna |
+| Extensión de tríceps sobre la cabeza en polea | De espaldas a la polea, inclinado hacia delante, codos junto a la cabeza; solo se mueven los antebrazos | FEDB (con polea baja) | Polea a la altura del pecho para que el cable no cruce la espalda |
 
 Los músculos marcados parten de los que indica FEDB, con ajustes propios donde no tenemos ese músculo dibujado (por ejemplo, la zona media de la espalda se marca como trapecio).
 

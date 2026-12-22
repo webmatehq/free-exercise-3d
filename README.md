@@ -1,8 +1,8 @@
 # free-exercise-3d
 
-69 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
+74 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
 
-*69 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
+*74 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
 
 ![Preview of all the animations](preview.webp)
 
@@ -135,6 +135,13 @@ Click an image to open its video.
 </tr>
 <tr>
 <td align="center" width="25%"><a href="out/standing-dumbbell-shoulder-press.mp4"><img src="out/standing-dumbbell-shoulder-press.webp" width="200" alt="Standing dumbbell shoulder press"></a><br><b>Standing dumbbell shoulder press</b><br>Press de hombros de pie con mancuernas</td>
+<td align="center" width="25%"><a href="out/arnold-dumbbell-press.mp4"><img src="out/arnold-dumbbell-press.webp" width="200" alt="Arnold dumbbell press"></a><br><b>Arnold dumbbell press</b><br>Press Arnold con mancuernas</td>
+<td align="center" width="25%"><a href="out/glute-kickback.mp4"><img src="out/glute-kickback.webp" width="200" alt="Glute kickback"></a><br><b>Glute kickback</b><br>Patada de glúteo en cuadrupedia</td>
+<td align="center" width="25%"><a href="out/goblet-squat.mp4"><img src="out/goblet-squat.webp" width="200" alt="Goblet squat"></a><br><b>Goblet squat</b><br>Sentadilla goblet</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/cable-rope-overhead-triceps-extension.mp4"><img src="out/cable-rope-overhead-triceps-extension.webp" width="200" alt="Cable rope overhead triceps extension"></a><br><b>Cable rope overhead triceps extension</b><br>Extensión de tríceps sobre la cabeza en polea</td>
+<td align="center" width="25%"><a href="out/dumbbell-step-up.mp4"><img src="out/dumbbell-step-up.webp" width="200" alt="Dumbbell step-up"></a><br><b>Dumbbell step-up</b><br>Subida al banco con mancuernas</td>
 </tr>
 </table>
 
@@ -159,7 +166,7 @@ Everything in this repository is released under [CC0 1.0](LICENSE). The body com
 
 ## En español
 
-69 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
+74 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
 
 - **Videos:** en [`out/`](out), cada ejercicio tiene un video de 1080 px, otro de 540 px para móvil y una imagen fija.
 - **Lista:** [`catalog.json`](catalog.json) tiene los nombres en español e inglés, los músculos y la duración.

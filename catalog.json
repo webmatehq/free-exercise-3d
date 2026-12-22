@@ -1308,5 +1308,99 @@
   "video": "out/standing-dumbbell-shoulder-press.mp4",
   "video_small": "out/standing-dumbbell-shoulder-press-540.mp4",
   "poster": "out/standing-dumbbell-shoulder-press.webp"
+ },
+ {
+  "id": "arnold-dumbbell-press",
+  "name_en": "Arnold dumbbell press",
+  "name_es": "Press Arnold con mancuernas",
+  "primary": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4.8,
+  "free_exercise_db_ids": [
+   "Arnold_Dumbbell_Press"
+  ],
+  "video": "out/arnold-dumbbell-press.mp4",
+  "video_small": "out/arnold-dumbbell-press-540.mp4",
+  "poster": "out/arnold-dumbbell-press.webp"
+ },
+ {
+  "id": "glute-kickback",
+  "name_en": "Glute kickback",
+  "name_es": "Patada de glúteo en cuadrupedia",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "duration": 3.2,
+  "free_exercise_db_ids": [
+   "Glute_Kickback"
+  ],
+  "video": "out/glute-kickback.mp4",
+  "video_small": "out/glute-kickback-540.mp4",
+  "poster": "out/glute-kickback.webp"
+ },
+ {
+  "id": "goblet-squat",
+  "name_en": "Goblet squat",
+  "name_es": "Sentadilla goblet",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "abs"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Goblet_Squat"
+  ],
+  "video": "out/goblet-squat.mp4",
+  "video_small": "out/goblet-squat-540.mp4",
+  "poster": "out/goblet-squat.webp"
+ },
+ {
+  "id": "cable-rope-overhead-triceps-extension",
+  "name_en": "Cable rope overhead triceps extension",
+  "name_es": "Extensión de tríceps sobre la cabeza en polea",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Cable_Rope_Overhead_Triceps_Extension"
+  ],
+  "video": "out/cable-rope-overhead-triceps-extension.mp4",
+  "video_small": "out/cable-rope-overhead-triceps-extension-540.mp4",
+  "poster": "out/cable-rope-overhead-triceps-extension.webp"
+ },
+ {
+  "id": "dumbbell-step-up",
+  "name_en": "Dumbbell step-up",
+  "name_es": "Subida al banco con mancuernas",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "duration": 5.6,
+  "free_exercise_db_ids": [
+   "Dumbbell_Step_Ups"
+  ],
+  "video": "out/dumbbell-step-up.mp4",
+  "video_small": "out/dumbbell-step-up-540.mp4",
+  "poster": "out/dumbbell-step-up.webp"
  }
 ]
