@@ -1173,5 +1173,140 @@
   "video": "out/barbell-upright-row.mp4",
   "video_small": "out/barbell-upright-row-540.mp4",
   "poster": "out/barbell-upright-row.webp"
+ },
+ {
+  "id": "bicycle-crunch",
+  "name_en": "Bicycle crunch",
+  "name_es": "Crunch bicicleta",
+  "primary": [
+   "abs",
+   "obliques"
+  ],
+  "secondary": [
+   "hipflexors"
+  ],
+  "duration": 3.2,
+  "free_exercise_db_ids": [
+   "Air_Bike"
+  ],
+  "video": "out/bicycle-crunch.mp4",
+  "video_small": "out/bicycle-crunch-540.mp4",
+  "poster": "out/bicycle-crunch.webp"
+ },
+ {
+  "id": "barbell-pullover",
+  "name_en": "Barbell pullover",
+  "name_es": "Pullover con barra",
+  "primary": [
+   "lats",
+   "chest"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Bent-Arm_Barbell_Pullover"
+  ],
+  "video": "out/barbell-pullover.mp4",
+  "video_small": "out/barbell-pullover-540.mp4",
+  "poster": "out/barbell-pullover.webp"
+ },
+ {
+  "id": "bench-dip",
+  "name_en": "Bench dip",
+  "name_es": "Fondos en banco",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "frontdelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Bench_Dips"
+  ],
+  "video": "out/bench-dip.mp4",
+  "video_small": "out/bench-dip-540.mp4",
+  "poster": "out/bench-dip.webp"
+ },
+ {
+  "id": "concentration-curl",
+  "name_en": "Concentration curl",
+  "name_es": "Curl concentrado",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Concentration_Curls"
+  ],
+  "video": "out/concentration-curl.mp4",
+  "video_small": "out/concentration-curl-540.mp4",
+  "poster": "out/concentration-curl.webp"
+ },
+ {
+  "id": "dumbbell-upright-row",
+  "name_en": "Dumbbell upright row",
+  "name_es": "Remo al mentón con mancuernas",
+  "primary": [
+   "sidedelt",
+   "traps"
+  ],
+  "secondary": [
+   "frontdelt",
+   "biceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Standing_Dumbbell_Upright_Row"
+  ],
+  "video": "out/dumbbell-upright-row.mp4",
+  "video_small": "out/dumbbell-upright-row-540.mp4",
+  "poster": "out/dumbbell-upright-row.webp"
+ },
+ {
+  "id": "single-leg-dumbbell-deadlift",
+  "name_en": "Single-leg dumbbell deadlift",
+  "name_es": "Peso muerto a una pierna con mancuerna",
+  "primary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "lowerback",
+   "adductors"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Kettlebell_One-Legged_Deadlift"
+  ],
+  "video": "out/single-leg-dumbbell-deadlift.mp4",
+  "video_small": "out/single-leg-dumbbell-deadlift-540.mp4",
+  "poster": "out/single-leg-dumbbell-deadlift.webp"
+ },
+ {
+  "id": "standing-dumbbell-shoulder-press",
+  "name_en": "Standing dumbbell shoulder press",
+  "name_es": "Press de hombros de pie con mancuernas",
+  "primary": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondary": [
+   "triceps",
+   "traps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Standing_Dumbbell_Press"
+  ],
+  "video": "out/standing-dumbbell-shoulder-press.mp4",
+  "video_small": "out/standing-dumbbell-shoulder-press-540.mp4",
+  "poster": "out/standing-dumbbell-shoulder-press.webp"
  }
 ]

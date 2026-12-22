@@ -35,7 +35,7 @@ Los ángulos son de flexión: 0° = articulación recta.
 | Pies | Tobillos flexionados, apoyo en los dedos | ACE |
 | Músculos | Principal: pectoral. Secundarios: tríceps, deltoides anterior | NASM |
 
-## Los otros 59 ejercicios
+## Los otros 66 ejercicios
 FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n de la biblioteca de ACE.
 
 | Ejercicio | Técnica usada | Fuentes | Decisión propia o diferencia |
@@ -99,6 +99,13 @@ FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n d
 | Pullover en polea con brazos rectos | De pie, tronco inclinado ~22°, brazos casi rectos bajan la barra desde la altura de la cabeza hasta los muslos | FEDB | Codo con una flexión pequeña y fija |
 | Sentadilla con mancuernas | Mancuernas colgando a los lados, talones apoyados, rodilla hasta ~108° | FEDB | Profundidad algo menor que la sentadilla con barra para que las mancuernas no toquen el suelo |
 | Superman | Boca abajo, se elevan a la vez pecho, brazos estirados al frente y piernas, pausa arriba | FEDB | Brazos un poco abiertos en Y |
+| Remo al mentón con mancuernas | Mancuernas pegadas al cuerpo suben hasta el pecho, codos por encima de las manos | FEDB | Codos a la altura del hombro como máximo |
+| Pullover con barra | Tumbado en banco plano, codos algo flexionados, la barra baja por detrás de la cabeza hasta la altura del banco | FEDB | Recorrido hasta ~80° para no forzar el hombro |
+| Fondos en banco | Manos en el borde del banco detrás del cuerpo, piernas estiradas, bajar hasta codo ~90° | FEDB | Talones apoyados en el suelo |
+| Crunch bicicleta | Boca arriba, manos detrás de la cabeza, codo hacia la rodilla contraria mientras la otra pierna se estira | FEDB | Giro de tronco de ~30° |
+| Peso muerto a una pierna con mancuerna | Bisagra de cadera sobre una pierna, la otra se eleva en línea con el tronco, espalda neutra | FEDB (versión con pesa rusa) | Mancuerna en la mano contraria a la pierna de apoyo |
+| Curl concentrado | Sentado, tronco inclinado, brazo colgando junto a la pierna, codo quieto | FEDB | La otra mano se apoya en la rodilla |
+| Press de hombros de pie con mancuernas | De pie, mancuernas desde la altura de los hombros hasta arriba con los brazos casi rectos | FEDB | Igual que la versión sentada |
 
 Los músculos marcados parten de los que indica FEDB, con ajustes propios donde no tenemos ese músculo dibujado (por ejemplo, la zona media de la espalda se marca como trapecio).
 

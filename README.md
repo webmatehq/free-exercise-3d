@@ -1,8 +1,8 @@
 # free-exercise-3d
 
-62 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
+69 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
 
-*62 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
+*69 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
 
 ![Preview of all the animations](preview.webp)
 
@@ -124,6 +124,17 @@ Click an image to open its video.
 <tr>
 <td align="center" width="25%"><a href="out/superman.mp4"><img src="out/superman.webp" width="200" alt="Superman"></a><br><b>Superman</b><br>Superman</td>
 <td align="center" width="25%"><a href="out/barbell-upright-row.mp4"><img src="out/barbell-upright-row.webp" width="200" alt="Barbell upright row"></a><br><b>Barbell upright row</b><br>Remo al mentón con barra</td>
+<td align="center" width="25%"><a href="out/bicycle-crunch.mp4"><img src="out/bicycle-crunch.webp" width="200" alt="Bicycle crunch"></a><br><b>Bicycle crunch</b><br>Crunch bicicleta</td>
+<td align="center" width="25%"><a href="out/barbell-pullover.mp4"><img src="out/barbell-pullover.webp" width="200" alt="Barbell pullover"></a><br><b>Barbell pullover</b><br>Pullover con barra</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/bench-dip.mp4"><img src="out/bench-dip.webp" width="200" alt="Bench dip"></a><br><b>Bench dip</b><br>Fondos en banco</td>
+<td align="center" width="25%"><a href="out/concentration-curl.mp4"><img src="out/concentration-curl.webp" width="200" alt="Concentration curl"></a><br><b>Concentration curl</b><br>Curl concentrado</td>
+<td align="center" width="25%"><a href="out/dumbbell-upright-row.mp4"><img src="out/dumbbell-upright-row.webp" width="200" alt="Dumbbell upright row"></a><br><b>Dumbbell upright row</b><br>Remo al mentón con mancuernas</td>
+<td align="center" width="25%"><a href="out/single-leg-dumbbell-deadlift.mp4"><img src="out/single-leg-dumbbell-deadlift.webp" width="200" alt="Single-leg dumbbell deadlift"></a><br><b>Single-leg dumbbell deadlift</b><br>Peso muerto a una pierna con mancuerna</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/standing-dumbbell-shoulder-press.mp4"><img src="out/standing-dumbbell-shoulder-press.webp" width="200" alt="Standing dumbbell shoulder press"></a><br><b>Standing dumbbell shoulder press</b><br>Press de hombros de pie con mancuernas</td>
 </tr>
 </table>
 
@@ -148,7 +159,7 @@ Everything in this repository is released under [CC0 1.0](LICENSE). The body com
 
 ## En español
 
-62 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
+69 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
 
 - **Videos:** en [`out/`](out), cada ejercicio tiene un video de 1080 px, otro de 540 px para móvil y una imagen fija.
 - **Lista:** [`catalog.json`](catalog.json) tiene los nombres en español e inglés, los músculos y la duración.
