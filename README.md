@@ -1,8 +1,8 @@
 # free-exercise-3d
 
-74 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
+97 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
 
-*74 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
+*97 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
 
 ![Preview of all the animations](preview.webp)
 
@@ -142,6 +142,41 @@ Click an image to open its video.
 <tr>
 <td align="center" width="25%"><a href="out/cable-rope-overhead-triceps-extension.mp4"><img src="out/cable-rope-overhead-triceps-extension.webp" width="200" alt="Cable rope overhead triceps extension"></a><br><b>Cable rope overhead triceps extension</b><br>Extensión de tríceps sobre la cabeza en polea</td>
 <td align="center" width="25%"><a href="out/dumbbell-step-up.mp4"><img src="out/dumbbell-step-up.webp" width="200" alt="Dumbbell step-up"></a><br><b>Dumbbell step-up</b><br>Subida al banco con mancuernas</td>
+<td align="center" width="25%"><a href="out/cable-lateral-raise.mp4"><img src="out/cable-lateral-raise.webp" width="200" alt="Cable lateral raise"></a><br><b>Cable lateral raise</b><br>Elevación lateral en polea</td>
+<td align="center" width="25%"><a href="out/dumbbell-pullover.mp4"><img src="out/dumbbell-pullover.webp" width="200" alt="Dumbbell pullover"></a><br><b>Dumbbell pullover</b><br>Pullover con mancuerna</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/mountain-climber.mp4"><img src="out/mountain-climber.webp" width="200" alt="Mountain climber"></a><br><b>Mountain climber</b><br>Escaladores</td>
+<td align="center" width="25%"><a href="out/side-plank.mp4"><img src="out/side-plank.webp" width="200" alt="Side plank"></a><br><b>Side plank</b><br>Plancha lateral</td>
+<td align="center" width="25%"><a href="out/ez-bar-curl.mp4"><img src="out/ez-bar-curl.webp" width="200" alt="EZ-bar curl"></a><br><b>EZ-bar curl</b><br>Curl de bíceps con barra Z</td>
+<td align="center" width="25%"><a href="out/ez-bar-skull-crusher.mp4"><img src="out/ez-bar-skull-crusher.webp" width="200" alt="EZ-bar skull crusher"></a><br><b>EZ-bar skull crusher</b><br>Rompecráneos con barra Z</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/incline-dumbbell-curl.mp4"><img src="out/incline-dumbbell-curl.webp" width="200" alt="Incline dumbbell curl"></a><br><b>Incline dumbbell curl</b><br>Curl inclinado con mancuernas</td>
+<td align="center" width="25%"><a href="out/cable-curl.mp4"><img src="out/cable-curl.webp" width="200" alt="Cable curl"></a><br><b>Cable curl</b><br>Curl de bíceps en polea</td>
+<td align="center" width="25%"><a href="out/cable-rope-hammer-curl.mp4"><img src="out/cable-rope-hammer-curl.webp" width="200" alt="Cable rope hammer curl"></a><br><b>Cable rope hammer curl</b><br>Curl martillo en polea con cuerda</td>
+<td align="center" width="25%"><a href="out/seated-barbell-shoulder-press.mp4"><img src="out/seated-barbell-shoulder-press.webp" width="200" alt="Seated barbell shoulder press"></a><br><b>Seated barbell shoulder press</b><br>Press militar sentado con barra</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/alternating-dumbbell-front-raise.mp4"><img src="out/alternating-dumbbell-front-raise.webp" width="200" alt="Alternating dumbbell front raise"></a><br><b>Alternating dumbbell front raise</b><br>Elevación frontal alterna con mancuernas</td>
+<td align="center" width="25%"><a href="out/seated-rear-delt-raise.mp4"><img src="out/seated-rear-delt-raise.webp" width="200" alt="Seated bent-over rear delt raise"></a><br><b>Seated bent-over rear delt raise</b><br>Pájaros sentado con mancuernas</td>
+<td align="center" width="25%"><a href="out/incline-hammer-grip-dumbbell-press.mp4"><img src="out/incline-hammer-grip-dumbbell-press.webp" width="200" alt="Incline hammer-grip dumbbell press"></a><br><b>Incline hammer-grip dumbbell press</b><br>Press inclinado con agarre neutro</td>
+<td align="center" width="25%"><a href="out/chest-dip.mp4"><img src="out/chest-dip.webp" width="200" alt="Chest dip"></a><br><b>Chest dip</b><br>Fondos en paralelas (pecho)</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/incline-push-up.mp4"><img src="out/incline-push-up.webp" width="200" alt="Incline push-up"></a><br><b>Incline push-up</b><br>Flexiones con manos en banco</td>
+<td align="center" width="25%"><a href="out/v-bar-lat-pulldown.mp4"><img src="out/v-bar-lat-pulldown.webp" width="200" alt="V-bar lat pulldown"></a><br><b>V-bar lat pulldown</b><br>Jalón al pecho con agarre en V</td>
+<td align="center" width="25%"><a href="out/close-grip-lat-pulldown.mp4"><img src="out/close-grip-lat-pulldown.webp" width="200" alt="Close-grip lat pulldown"></a><br><b>Close-grip lat pulldown</b><br>Jalón al pecho agarre cerrado</td>
+<td align="center" width="25%"><a href="out/barbell-glute-bridge.mp4"><img src="out/barbell-glute-bridge.webp" width="200" alt="Barbell glute bridge"></a><br><b>Barbell glute bridge</b><br>Puente de glúteos con barra</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/single-leg-glute-bridge.mp4"><img src="out/single-leg-glute-bridge.webp" width="200" alt="Single-leg glute bridge"></a><br><b>Single-leg glute bridge</b><br>Puente de glúteos a una pierna</td>
+<td align="center" width="25%"><a href="out/dead-bug.mp4"><img src="out/dead-bug.webp" width="200" alt="Dead bug"></a><br><b>Dead bug</b><br>Dead bug</td>
+<td align="center" width="25%"><a href="out/reverse-crunch.mp4"><img src="out/reverse-crunch.webp" width="200" alt="Reverse crunch"></a><br><b>Reverse crunch</b><br>Crunch inverso</td>
+<td align="center" width="25%"><a href="out/kneeling-cable-crunch.mp4"><img src="out/kneeling-cable-crunch.webp" width="200" alt="Kneeling cable crunch"></a><br><b>Kneeling cable crunch</b><br>Crunch en polea de rodillas</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/pallof-press.mp4"><img src="out/pallof-press.webp" width="200" alt="Pallof press"></a><br><b>Pallof press</b><br>Press Pallof en polea</td>
 </tr>
 </table>
 
@@ -166,7 +201,7 @@ Everything in this repository is released under [CC0 1.0](LICENSE). The body com
 
 ## En español
 
-74 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
+97 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
 
 - **Videos:** en [`out/`](out), cada ejercicio tiene un video de 1080 px, otro de 540 px para móvil y una imagen fija.
 - **Lista:** [`catalog.json`](catalog.json) tiene los nombres en español e inglés, los músculos y la duración.

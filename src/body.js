@@ -67,8 +67,8 @@ export class Body{
   world(n,r){const i=this.ix[n];return r.clone().sub(this.bones[i].h).applyQuaternion(this.q[i]).add(this.p[i])}
   // child follows parent, plus an extra world-space rotation
   fk(n,extra){const i=this.ix[n],b=this.bones[i],j=this.ix[b.parent];this.q[i].copy(this.q[j]);if(extra)this.q[i].premultiply(extra);this.p[i].copy(this.world(b.parent,b.h))}
-  torso({pos,lean=0,spine=0,neck=0,headq=0,shrug=0,scap=0,armLift=0,twist=0,upper=0}){this.gird={shrug,scap};
-    this.reset();const i=0;this.q[i]=rot(X,lean);this.p[i]=pos.clone();
+  torso({pos,lean=0,spine=0,neck=0,headq=0,shrug=0,scap=0,armLift=0,twist=0,upper=0,spin=0}){this.gird={shrug,scap};
+    this.reset();const i=0;this.q[i]=rot(X,lean).multiply(rot(Y,spin));this.p[i]=pos.clone();
     const ax=X;for(const b of['spine05','spine04','spine03','spine02','spine01']){const up=/0[123]$/.test(b)?upper/3:0,yy=Y.clone().applyQuaternion(this.q[this.ix[this.bones[this.ix[b]].parent]]),xx=X.clone().applyQuaternion(this.q[this.ix[this.bones[this.ix[b]].parent]]);this.fk(b,rot(yy,twist/5).multiply(rot(twist?xx:ax,spine/5+up)))}
     for(const b of['neck01','neck02','neck03'])this.fk(b,rot(ax,neck/3));this.fk('head',rot(ax,headq));
     for(const s of['L','R']){const sg=s=='L'?1:-1,q=this.q[this.ix.spine01];this.fk('pelvis.'+s);

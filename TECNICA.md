@@ -35,7 +35,7 @@ Los ángulos son de flexión: 0° = articulación recta.
 | Pies | Tobillos flexionados, apoyo en los dedos | ACE |
 | Músculos | Principal: pectoral. Secundarios: tríceps, deltoides anterior | NASM |
 
-## Los otros 71 ejercicios
+## Los otros 94 ejercicios
 FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n de la biblioteca de ACE.
 
 | Ejercicio | Técnica usada | Fuentes | Decisión propia o diferencia |
@@ -111,6 +111,29 @@ FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n d
 | Subida al banco con mancuernas | Un pie en el banco, se empuja con esa pierna hasta quedar de pie encima y se baja controlado | FEDB | Banco plano de 43 cm como cajón |
 | Patada de glúteo en cuadrupedia | A cuatro patas, rodilla doblada a 90°, el talón sube hacia el techo hasta que el muslo pasa la línea de la espalda | FEDB | Solo una pierna |
 | Extensión de tríceps sobre la cabeza en polea | De espaldas a la polea, inclinado hacia delante, codos junto a la cabeza; solo se mueven los antebrazos | FEDB (con polea baja) | Polea a la altura del pecho para que el cable no cruce la espalda |
+| Elevación lateral en polea | De pie entre dos poleas bajas, cada mano coge el cable del lado contrario; los brazos suben por los lados hasta la altura del hombro con el codo algo flexionado | FEDB (versión sentada) | De pie en vez de sentado; los cables se cruzan delante del cuerpo |
+| Pullover con mancuerna | Tumbado en banco plano, las dos palmas sujetan la cabeza superior de una mancuerna; los brazos bajan por detrás de la cabeza | FEDB | Codos algo flexionados, recorrido hasta ~74° |
+| Escaladores | Posición alta de flexión, las rodillas van hacia el pecho alternando piernas | FEDB | La cadera sube un poco en el cambio de pierna para que la rodilla no toque el suelo |
+| Plancha lateral | De lado sobre el antebrazo, codo bajo el hombro, cuerpo en línea recta, pies apilados | FEDB | Se mantiene la posición; la mano de arriba descansa en la cadera |
+| Curl de bíceps con barra Z | Agarre en las partes inclinadas de la barra, codos quietos, la barra sube hasta el hombro | FEDB | Palmas giradas ~20° por la forma de la barra |
+| Rompecráneos con barra Z | Tumbado, brazos quietos, la barra baja hacia la frente | FEDB | — |
+| Curl inclinado con mancuernas | Recostado en banco inclinado, brazos colgando, solo se mueven los antebrazos | FEDB | Empieza con las palmas enfrentadas y las gira al subir, para no chocar con los muslos |
+| Curl de bíceps en polea | De pie frente a una polea baja, codos pegados, la barra sube hasta el hombro | FEDB | — |
+| Curl martillo en polea con cuerda | Polea baja con cuerda, palmas enfrentadas, codos quietos | FEDB | — |
+| Press militar sentado con barra | Sentado con respaldo, la barra va de la clavícula a brazos estirados | FEDB | — |
+| Elevación frontal alterna con mancuernas | Un brazo cada vez, casi recto, hasta un poco por encima de la horizontal | FEDB | El segundo brazo sube cuando el primero ya ha bajado |
+| Pájaros sentado con mancuernas | Sentado en el borde del banco, pecho hacia los muslos, brazos abiertos hasta la altura del hombro | FEDB, Sweat | Tronco a ~60° |
+| Press inclinado con agarre neutro | Banco inclinado, palmas enfrentadas todo el recorrido | FEDB | — |
+| Fondos en paralelas (pecho) | Tronco inclinado ~30° hacia delante y codos algo abiertos | FEDB | — |
+| Flexiones con manos en banco | Manos en el borde del banco, cuerpo recto, el pecho baja hacia el borde | FEDB | Banco de 43 cm |
+| Jalón al pecho con agarre en V | Palmas enfrentadas, tronco algo hacia atrás, el agarre baja hasta el pecho | FEDB | Tronco a ~20° (FEDB: ~30°) |
+| Jalón al pecho agarre cerrado | Agarre prono más cerrado que los hombros, la barra baja hasta el pecho | FEDB | — |
+| Puente de glúteos con barra | Espalda alta en el suelo, barra sobre la cadera, se empuja con los talones | FEDB | Las manos sujetan la barra |
+| Puente de glúteos a una pierna | Un pie apoyado, la otra pierna estirada; arriba forma línea con el tronco | FEDB, MasterClass | Pierna libre estirada (FEDB: rodilla al pecho) |
+| Dead bug | Boca arriba, bajan a la vez un brazo y la pierna contraria, zona lumbar en el suelo | FEDB, Nike | — |
+| Crunch inverso | Muslos verticales y rodillas a 90°; las rodillas van al pecho y la pelvis se despega del suelo | FEDB | La pelvis sube ~9 cm |
+| Crunch en polea de rodillas | Cuerda junto a la cabeza, cadera quieta, se enrolla el tronco y los codos van hacia los muslos | FEDB, Workout Labs | — |
+| Press Pallof en polea | De lado a la polea, a la altura del pecho; se empuja al frente sin que gire el tronco | FEDB, BarBend | Agarre vertical con las dos manos |
 
 Los músculos marcados parten de los que indica FEDB, con ajustes propios donde no tenemos ese músculo dibujado (por ejemplo, la zona media de la espalda se marca como trapecio).
 
@@ -121,6 +144,7 @@ Los músculos marcados parten de los que indica FEDB, con ajustes propios donde 
 - [Human Kinetics: sentadilla](https://us.humankinetics.com/blogs/strength-conditioning-fitness/squat-technique), [flexión](https://us.humankinetics.com/blogs/excerpt/proper-push-up-form)
 - [NASM: flexión](https://blog.nasm.org/nasm-guide-to-push-ups/form-and-technique), [UNMC: sentadilla](https://www.unmc.edu/cfhl/_documents/back_squat_transcript.txt)
 - [free-exercise-db](https://github.com/yuhonas/free-exercise-db). Fichas ACE: `acefitness.org/resources/everyone/exercise-library/<n>/`
+- Lote 7: [MasterClass: puente a una pierna](https://www.masterclass.com/articles/single-leg-glute-bridge-guide), [Nike: dead bug](https://www.nike.com/a/perfect-deadbug-form), [Sweat: pájaros sentado](https://sweat.com/exercises/seated-bent-over-rear-delt-raise), [Workout Labs: crunch en polea](https://workoutlabs.com/exercise-guide/kneeling-cable-crunches/), [BarBend: Pallof](https://barbend.com/pallof-press)
 - Estudios: [PMC9659300](https://pmc.ncbi.nlm.nih.gov/articles/PMC9659300/) (fondos), [PMC11565377](https://pmc.ncbi.nlm.nih.gov/articles/PMC11565377/), [PMC4262933](https://pmc.ncbi.nlm.nih.gov/articles/PMC4262933/), [PMC3867095](https://pmc.ncbi.nlm.nih.gov/articles/PMC3867095/), [PMC9121296](https://pmc.ncbi.nlm.nih.gov/articles/PMC9121296/), [PMC6047503](https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/)
 
 ## Origen y licencias

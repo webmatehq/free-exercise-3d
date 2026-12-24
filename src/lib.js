@@ -10,7 +10,7 @@ export const n3=(x,y,z)=>V(x,y,z).normalize();
 export const mix=(a,b,t)=>a.clone().lerp(b,t);
 export const jp=(b,n)=>b.p[b.ix[n]].clone();
 // torso placed by the point midway between the hip joints
-export function body(b,hip,lean,o={}){const L=b.leg.L,off=L.H.clone().sub(b.R('root'));off.x=0;off.applyAxisAngle(X,lean*R);b.torso({pos:hip.clone().sub(off),lean,scap:6,shrug:-3,...o})}
+export function body(b,hip,lean,o={}){const L=b.leg.L,off=L.H.clone().sub(b.R('root'));off.x=0;off.applyQuaternion(rot(X,lean).multiply(rot(Y,o.spin||0)));b.torso({pos:hip.clone().sub(off),lean,scap:6,shrug:-3,...o})}
 export const dirs=b=>{const q=b.q[b.ix.spine01];return{up:Y.clone().applyQuaternion(q),fw:Z.clone().applyQuaternion(q),rt:X.clone().applyQuaternion(q)}};
 // point of the trunk/head given in rest-pose coordinates
 export const on=(b,x,y,z,bone)=>b.world(bone||(y>1.56?'head':y>1.28?'spine01':y>1.16?'spine03':y>1.05?'spine05':'root'),V(x,y,z));
