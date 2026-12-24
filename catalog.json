@@ -1837,5 +1837,806 @@
   "video": "out/v-bar-lat-pulldown.mp4",
   "video_small": "out/v-bar-lat-pulldown-540.mp4",
   "poster": "out/v-bar-lat-pulldown.webp"
+ },
+ {
+  "id": "ab-wheel-rollout",
+  "name_en": "Ab wheel rollout",
+  "name_es": "Rueda abdominal",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "lats",
+   "frontdelt"
+  ],
+  "duration": 4.2,
+  "free_exercise_db_ids": [
+   "Ab_Roller"
+  ],
+  "video": "out/ab-wheel-rollout.mp4",
+  "video_small": "out/ab-wheel-rollout-540.mp4",
+  "poster": "out/ab-wheel-rollout.webp"
+ },
+ {
+  "id": "band-assisted-pull-up",
+  "name_en": "Band-assisted pull-up",
+  "name_es": "Dominadas asistidas con banda",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt",
+   "traps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Band_Assisted_Pull-Up"
+  ],
+  "video": "out/band-assisted-pull-up.mp4",
+  "video_small": "out/band-assisted-pull-up-540.mp4",
+  "poster": "out/band-assisted-pull-up.webp"
+ },
+ {
+  "id": "barbell-walking-lunge",
+  "name_en": "Barbell walking lunge",
+  "name_es": "Zancadas caminando con barra",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves",
+   "adductors"
+  ],
+  "duration": 5.8,
+  "free_exercise_db_ids": [
+   "Barbell_Walking_Lunge"
+  ],
+  "video": "out/barbell-walking-lunge.mp4",
+  "video_small": "out/barbell-walking-lunge-540.mp4",
+  "poster": "out/barbell-walking-lunge.webp"
+ },
+ {
+  "id": "barbell-box-squat",
+  "name_en": "Barbell box squat",
+  "name_es": "Sentadilla al cajón con barra",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lowerback",
+   "adductors"
+  ],
+  "duration": 4.3,
+  "free_exercise_db_ids": [
+   "Box_Squat"
+  ],
+  "video": "out/barbell-box-squat.mp4",
+  "video_small": "out/barbell-box-squat-540.mp4",
+  "poster": "out/barbell-box-squat.webp"
+ },
+ {
+  "id": "bodyweight-walking-lunge",
+  "name_en": "Bodyweight walking lunge",
+  "name_es": "Zancadas caminando",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves",
+   "adductors"
+  ],
+  "duration": 5.8,
+  "free_exercise_db_ids": [
+   "Bodyweight_Walking_Lunge"
+  ],
+  "video": "out/bodyweight-walking-lunge.mp4",
+  "video_small": "out/bodyweight-walking-lunge-540.mp4",
+  "poster": "out/bodyweight-walking-lunge.webp"
+ },
+ {
+  "id": "cable-deadlift",
+  "name_en": "Cable deadlift",
+  "name_es": "Peso muerto en polea",
+  "primary": [
+   "quads",
+   "glutes",
+   "hamstrings"
+  ],
+  "secondary": [
+   "lowerback",
+   "forearm"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Cable_Deadlifts"
+  ],
+  "video": "out/cable-deadlift.mp4",
+  "video_small": "out/cable-deadlift-540.mp4",
+  "poster": "out/cable-deadlift.webp"
+ },
+ {
+  "id": "seated-cable-shoulder-press",
+  "name_en": "Seated cable shoulder press",
+  "name_es": "Press de hombros en polea sentado",
+  "primary": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Seated_Cable_Shoulder_Press"
+  ],
+  "video": "out/seated-cable-shoulder-press.mp4",
+  "video_small": "out/seated-cable-shoulder-press-540.mp4",
+  "poster": "out/seated-cable-shoulder-press.webp"
+ },
+ {
+  "id": "seated-cable-chest-press",
+  "name_en": "Seated cable chest press",
+  "name_es": "Press de pecho en polea sentado",
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Cable_Chest_Press"
+  ],
+  "video": "out/seated-cable-chest-press.mp4",
+  "video_small": "out/seated-cable-chest-press-540.mp4",
+  "poster": "out/seated-cable-chest-press.webp"
+ },
+ {
+  "id": "cable-rear-delt-fly",
+  "name_en": "Cable rear delt fly",
+  "name_es": "Pájaros en polea cruzada",
+  "primary": [
+   "reardelt"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Cable_Rear_Delt_Fly"
+  ],
+  "video": "out/cable-rear-delt-fly.mp4",
+  "video_small": "out/cable-rear-delt-fly-540.mp4",
+  "poster": "out/cable-rear-delt-fly.webp"
+ },
+ {
+  "id": "chest-supported-t-bar-row",
+  "name_en": "Chest-supported T-bar row",
+  "name_es": "Remo en T con apoyo de pecho",
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Lying_T-Bar_Row"
+  ],
+  "video": "out/chest-supported-t-bar-row.mp4",
+  "video_small": "out/chest-supported-t-bar-row-540.mp4",
+  "poster": "out/chest-supported-t-bar-row.webp"
+ },
+ {
+  "id": "inverted-row",
+  "name_en": "Inverted row",
+  "name_es": "Remo invertido",
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Inverted_Row"
+  ],
+  "video": "out/inverted-row.mp4",
+  "video_small": "out/inverted-row-540.mp4",
+  "poster": "out/inverted-row.webp"
+ },
+ {
+  "id": "two-arm-kettlebell-press",
+  "name_en": "Two-arm kettlebell press",
+  "name_es": "Press militar con dos kettlebells",
+  "primary": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4.2,
+  "free_exercise_db_ids": [
+   "Two-Arm_Kettlebell_Military_Press"
+  ],
+  "video": "out/two-arm-kettlebell-press.mp4",
+  "video_small": "out/two-arm-kettlebell-press-540.mp4",
+  "poster": "out/two-arm-kettlebell-press.webp"
+ },
+ {
+  "id": "one-arm-kettlebell-swing",
+  "name_en": "One-arm kettlebell swing",
+  "name_es": "Swing con kettlebell a una mano",
+  "primary": [
+   "glutes",
+   "hamstrings"
+  ],
+  "secondary": [
+   "lowerback",
+   "frontdelt"
+  ],
+  "duration": 2.6,
+  "free_exercise_db_ids": [
+   "One-Arm_Kettlebell_Swings"
+  ],
+  "video": "out/one-arm-kettlebell-swing.mp4",
+  "video_small": "out/one-arm-kettlebell-swing-540.mp4",
+  "poster": "out/one-arm-kettlebell-swing.webp"
+ },
+ {
+  "id": "smith-machine-bench-press",
+  "name_en": "Smith machine bench press",
+  "name_es": "Press de banca en multipower",
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Smith_Machine_Bench_Press"
+  ],
+  "video": "out/smith-machine-bench-press.mp4",
+  "video_small": "out/smith-machine-bench-press-540.mp4",
+  "poster": "out/smith-machine-bench-press.webp"
+ },
+ {
+  "id": "smith-machine-incline-bench-press",
+  "name_en": "Smith machine incline bench press",
+  "name_es": "Press inclinado en multipower",
+  "primary": [
+   "chest",
+   "frontdelt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Smith_Machine_Incline_Bench_Press"
+  ],
+  "video": "out/smith-machine-incline-bench-press.mp4",
+  "video_small": "out/smith-machine-incline-bench-press-540.mp4",
+  "poster": "out/smith-machine-incline-bench-press.webp"
+ },
+ {
+  "id": "smith-machine-shoulder-press",
+  "name_en": "Smith machine shoulder press",
+  "name_es": "Press militar en multipower",
+  "primary": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Smith_Machine_Overhead_Shoulder_Press"
+  ],
+  "video": "out/smith-machine-shoulder-press.mp4",
+  "video_small": "out/smith-machine-shoulder-press-540.mp4",
+  "poster": "out/smith-machine-shoulder-press.webp"
+ },
+ {
+  "id": "smith-machine-bent-over-row",
+  "name_en": "Smith machine bent-over row",
+  "name_es": "Remo inclinado en multipower",
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt",
+   "lowerback"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Smith_Machine_Bent_Over_Row"
+  ],
+  "video": "out/smith-machine-bent-over-row.mp4",
+  "video_small": "out/smith-machine-bent-over-row-540.mp4",
+  "poster": "out/smith-machine-bent-over-row.webp"
+ },
+ {
+  "id": "smith-machine-bulgarian-split-squat",
+  "name_en": "Smith machine Bulgarian split squat",
+  "name_es": "Sentadilla búlgara en multipower",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Smith_Single-Leg_Split_Squat"
+  ],
+  "video": "out/smith-machine-bulgarian-split-squat.mp4",
+  "video_small": "out/smith-machine-bulgarian-split-squat-540.mp4",
+  "poster": "out/smith-machine-bulgarian-split-squat.webp"
+ },
+ {
+  "id": "smith-machine-squat",
+  "name_en": "Smith machine squat",
+  "name_es": "Sentadilla en multipower",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lowerback"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Smith_Machine_Squat"
+  ],
+  "video": "out/smith-machine-squat.mp4",
+  "video_small": "out/smith-machine-squat-540.mp4",
+  "poster": "out/smith-machine-squat.webp"
+ },
+ {
+  "id": "split-squat-jump",
+  "name_en": "Split squat jump",
+  "name_es": "Zancada con salto alterno",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "duration": 3.6,
+  "free_exercise_db_ids": [
+   "Split_Squats"
+  ],
+  "video": "out/split-squat-jump.mp4",
+  "video_small": "out/split-squat-jump-540.mp4",
+  "poster": "out/split-squat-jump.webp"
+ },
+ {
+  "id": "t-bar-row",
+  "name_en": "T-bar row",
+  "name_es": "Remo en barra T",
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt",
+   "lowerback"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "T-Bar_Row_with_Handle"
+  ],
+  "video": "out/t-bar-row.mp4",
+  "video_small": "out/t-bar-row-540.mp4",
+  "poster": "out/t-bar-row.webp"
+ },
+ {
+  "id": "trap-bar-deadlift",
+  "name_en": "Trap bar deadlift",
+  "name_es": "Peso muerto con barra hexagonal",
+  "primary": [
+   "quads",
+   "glutes",
+   "hamstrings"
+  ],
+  "secondary": [
+   "lowerback",
+   "traps",
+   "forearm"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Trap_Bar_Deadlift"
+  ],
+  "video": "out/trap-bar-deadlift.mp4",
+  "video_small": "out/trap-bar-deadlift-540.mp4",
+  "poster": "out/trap-bar-deadlift.webp"
+ },
+ {
+  "id": "standing-cable-wood-chop",
+  "name_en": "Standing cable wood chop",
+  "name_es": "Leñador en polea",
+  "primary": [
+   "obliques",
+   "abs"
+  ],
+  "secondary": [
+   "frontdelt"
+  ],
+  "duration": 3.7,
+  "free_exercise_db_ids": [
+   "Standing_Cable_Wood_Chop"
+  ],
+  "video": "out/standing-cable-wood-chop.mp4",
+  "video_small": "out/standing-cable-wood-chop-540.mp4",
+  "poster": "out/standing-cable-wood-chop.webp"
+ },
+ {
+  "id": "ab-crunch-machine",
+  "name_en": "Ab crunch machine",
+  "name_es": "Crunch en máquina",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "hipflexors"
+  ],
+  "duration": 3.65,
+  "free_exercise_db_ids": [
+   "Ab_Crunch_Machine"
+  ],
+  "video": "out/ab-crunch-machine.mp4",
+  "video_small": "out/ab-crunch-machine-540.mp4",
+  "poster": "out/ab-crunch-machine.webp"
+ },
+ {
+  "id": "hip-abduction-machine",
+  "name_en": "Hip abduction machine",
+  "name_es": "Abducción de cadera en máquina",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [],
+  "duration": 3.8,
+  "free_exercise_db_ids": [
+   "Thigh_Abductor"
+  ],
+  "video": "out/hip-abduction-machine.mp4",
+  "video_small": "out/hip-abduction-machine-540.mp4",
+  "poster": "out/hip-abduction-machine.webp"
+ },
+ {
+  "id": "hip-adduction-machine",
+  "name_en": "Hip adduction machine",
+  "name_es": "Aducción de cadera en máquina",
+  "primary": [
+   "adductors"
+  ],
+  "secondary": [],
+  "duration": 3.8,
+  "free_exercise_db_ids": [
+   "Thigh_Adductor"
+  ],
+  "video": "out/hip-adduction-machine.mp4",
+  "video_small": "out/hip-adduction-machine-540.mp4",
+  "poster": "out/hip-adduction-machine.webp"
+ },
+ {
+  "id": "leg-press-calf-raise",
+  "name_en": "Leg press calf raise",
+  "name_es": "Gemelos en prensa",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "duration": 3.3,
+  "free_exercise_db_ids": [
+   "Calf_Press_On_The_Leg_Press_Machine"
+  ],
+  "video": "out/leg-press-calf-raise.mp4",
+  "video_small": "out/leg-press-calf-raise-540.mp4",
+  "poster": "out/leg-press-calf-raise.webp"
+ },
+ {
+  "id": "hack-squat",
+  "name_en": "Hack squat machine",
+  "name_es": "Sentadilla hack en máquina",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Hack_Squat"
+  ],
+  "video": "out/hack-squat.mp4",
+  "video_small": "out/hack-squat-540.mp4",
+  "poster": "out/hack-squat.webp"
+ },
+ {
+  "id": "lever-high-row",
+  "name_en": "Leverage high row",
+  "name_es": "Remo alto en máquina de palanca",
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Leverage_High_Row"
+  ],
+  "video": "out/lever-high-row.mp4",
+  "video_small": "out/lever-high-row-540.mp4",
+  "poster": "out/lever-high-row.webp"
+ },
+ {
+  "id": "back-extension",
+  "name_en": "45° back extension",
+  "name_es": "Extensión lumbar en banco a 45°",
+  "primary": [
+   "lowerback",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Hyperextensions_Back_Extensions"
+  ],
+  "video": "out/back-extension.mp4",
+  "video_small": "out/back-extension-540.mp4",
+  "poster": "out/back-extension.webp"
+ },
+ {
+  "id": "lever-seated-row",
+  "name_en": "Leverage iso row",
+  "name_es": "Remo sentado en máquina de palanca",
+  "primary": [
+   "lats",
+   "traps"
+  ],
+  "secondary": [
+   "biceps",
+   "reardelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Leverage_Iso_Row"
+  ],
+  "video": "out/lever-seated-row.mp4",
+  "video_small": "out/lever-seated-row-540.mp4",
+  "poster": "out/lever-seated-row.webp"
+ },
+ {
+  "id": "lever-incline-chest-press",
+  "name_en": "Leverage incline chest press",
+  "name_es": "Press inclinado en máquina de palanca",
+  "primary": [
+   "chest",
+   "frontdelt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Leverage_Incline_Chest_Press"
+  ],
+  "video": "out/lever-incline-chest-press.mp4",
+  "video_small": "out/lever-incline-chest-press-540.mp4",
+  "poster": "out/lever-incline-chest-press.webp"
+ },
+ {
+  "id": "lever-shoulder-press",
+  "name_en": "Leverage shoulder press",
+  "name_es": "Press de hombros en máquina de palanca",
+  "primary": [
+   "frontdelt",
+   "sidedelt"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Leverage_Shoulder_Press"
+  ],
+  "video": "out/lever-shoulder-press.mp4",
+  "video_small": "out/lever-shoulder-press-540.mp4",
+  "poster": "out/lever-shoulder-press.webp"
+ },
+ {
+  "id": "lever-chest-press",
+  "name_en": "Leverage chest press",
+  "name_es": "Press de pecho en máquina de palanca",
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Leverage_Chest_Press"
+  ],
+  "video": "out/lever-chest-press.mp4",
+  "video_small": "out/lever-chest-press-540.mp4",
+  "poster": "out/lever-chest-press.webp"
+ },
+ {
+  "id": "machine-preacher-curl",
+  "name_en": "Machine preacher curl",
+  "name_es": "Curl Scott en máquina",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Machine_Preacher_Curls"
+  ],
+  "video": "out/machine-preacher-curl.mp4",
+  "video_small": "out/machine-preacher-curl-540.mp4",
+  "poster": "out/machine-preacher-curl.webp"
+ },
+ {
+  "id": "machine-chest-press",
+  "name_en": "Machine chest press",
+  "name_es": "Press de pecho en máquina",
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "frontdelt"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Machine_Bench_Press"
+  ],
+  "video": "out/machine-chest-press.mp4",
+  "video_small": "out/machine-chest-press-540.mp4",
+  "poster": "out/machine-chest-press.webp"
+ },
+ {
+  "id": "machine-triceps-extension",
+  "name_en": "Machine triceps extension",
+  "name_es": "Extensión de tríceps en máquina",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Machine_Triceps_Extension"
+  ],
+  "video": "out/machine-triceps-extension.mp4",
+  "video_small": "out/machine-triceps-extension-540.mp4",
+  "poster": "out/machine-triceps-extension.webp"
+ },
+ {
+  "id": "preacher-curl",
+  "name_en": "Preacher curl",
+  "name_es": "Curl en banco Scott",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Preacher_Curl"
+  ],
+  "video": "out/preacher-curl.mp4",
+  "video_small": "out/preacher-curl-540.mp4",
+  "poster": "out/preacher-curl.webp"
+ },
+ {
+  "id": "reverse-machine-fly",
+  "name_en": "Reverse machine fly",
+  "name_es": "Pájaros en máquina (contractora inversa)",
+  "primary": [
+   "reardelt"
+  ],
+  "secondary": [
+   "traps"
+  ],
+  "duration": 4,
+  "free_exercise_db_ids": [
+   "Reverse_Machine_Flyes"
+  ],
+  "video": "out/reverse-machine-fly.mp4",
+  "video_small": "out/reverse-machine-fly-540.mp4",
+  "poster": "out/reverse-machine-fly.webp"
+ },
+ {
+  "id": "seated-calf-raise",
+  "name_en": "Seated calf raise",
+  "name_es": "Elevación de talones sentado",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "duration": 3.2,
+  "free_exercise_db_ids": [
+   "Seated_Calf_Raise"
+  ],
+  "video": "out/seated-calf-raise.mp4",
+  "video_small": "out/seated-calf-raise-540.mp4",
+  "poster": "out/seated-calf-raise.webp"
+ },
+ {
+  "id": "seated-leg-curl",
+  "name_en": "Seated leg curl",
+  "name_es": "Curl femoral sentado",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "duration": 3.8,
+  "free_exercise_db_ids": [
+   "Seated_Leg_Curl"
+  ],
+  "video": "out/seated-leg-curl.mp4",
+  "video_small": "out/seated-leg-curl-540.mp4",
+  "poster": "out/seated-leg-curl.webp"
+ },
+ {
+  "id": "standing-calf-raise-machine",
+  "name_en": "Standing calf raise machine",
+  "name_es": "Elevación de talones de pie en máquina",
+  "primary": [
+   "calves"
+  ],
+  "secondary": [],
+  "duration": 3.2,
+  "free_exercise_db_ids": [
+   "Standing_Calf_Raises"
+  ],
+  "video": "out/standing-calf-raise-machine.mp4",
+  "video_small": "out/standing-calf-raise-machine-540.mp4",
+  "poster": "out/standing-calf-raise-machine.webp"
  }
 ]

@@ -18,6 +18,13 @@ export const gear={
   // EZ bar: hands go at x = +-.16, on the angled parts
   ez_bar(){const g=new THREE.Group(),q=[[0,.012],[.045,.012],[.10,-.022],[.22,.022],[.285,0],[.36,0]].map(a=>V(a[0],a[1],0));for(const k of[-1,1]){const f=v=>V(k*v.x,v.y,0);for(let i=0;i<5;i++)g.add(rod(f(q[i]),f(q[i+1]),.014,M.steel));for(let i=1;i<5;i++){const j=sh(new THREE.Mesh(new THREE.SphereGeometry(.014,20,14),M.steel));j.position.copy(f(q[i]));g.add(j)}g.add(cyl(.022,.20,M.steel,k*.46),cyl(.032,.025,M.steel,k*.365),plate(.135,.045,k*.40),plate(.10,.035,k*.443),cyl(.032,.025,M.steel,k*.475))}return g},
   dumbbell(){const g=G(cyl(.014,.18,M.steel));for(const s of[-1,1])g.add(cyl(.056,.07,M.rub,s*.112,6),cyl(.030,.008,M.steel,s*.149));return g},
+  // kettlebell: origin = middle of the handle (axis x), the bell hangs along -y
+  kettlebell(){const g=G(cyl(.016,.13,M.steel)),b=sh(new THREE.Mesh(new THREE.SphereGeometry(.078,40,28),M.rub));b.position.y=-.122;g.add(b);for(const k of[-1,1]){const j=sh(new THREE.Mesh(new THREE.SphereGeometry(.016,18,12),M.steel));j.position.x=k*.065;g.add(j,rod(V(k*.065,0,0),V(k*.045,-.075,0),.016,M.steel))}return g},
+  // hex bar seen from above: neutral handles at x = +-.30, sleeves at the sides
+  trap_bar(){const g=new THREE.Group(),q=[[.40,0],[.24,.36],[-.24,.36],[-.40,0],[-.24,-.36],[.24,-.36]].map(a=>V(a[0],0,a[1]));for(let i=0;i<6;i++){g.add(rod(q[i],q[(i+1)%6],.017,M.frame));const j=sh(new THREE.Mesh(new THREE.SphereGeometry(.017,18,12),M.frame));j.position.copy(q[i]);g.add(j)}
+    for(const k of[-1,1])g.add(rod(V(k*.30,0,-.225),V(k*.30,0,.225),.015,M.steel),cyl(.025,.34,M.steel,k*.57),cyl(.036,.03,M.steel,k*.45),plate(.225,.055,k*.50),plate(.17,.04,k*.55),cyl(.04,.035,M.steel,k*.59));return g},
+  smith_bar(s=1){const g=G(cyl(.014,1.62,M.steel));for(const k of[-1,1])g.add(cyl(.034,.09,M.frame,k*.62),cyl(.036,.03,M.steel,k*.69),plate(.225,.055,k*.735),...(s==1?[plate(.17,.04,k*.785)]:[]));return g},
+  smith({z=0,h=2.2}={}){const g=new THREE.Group();for(const k of[-1,1])g.add(rod(V(k*.62,.04,z),V(k*.62,h,z),.018,M.steel),box(.06,h,.06,M.frame,k*.62,h/2,z-.16),box(.06,.06,.24,M.frame,k*.62,h-.03,z-.07),box(.06,.04,1.0,M.frame,k*.62,.02,z-.05));g.add(box(1.30,.06,.06,M.frame,0,h-.03,z-.16));return g},
   mat(){const m=box(.68,.012,2.0,M.mat,0,.006,0,.005);m.castShadow=false;return G(m)},
   short_bar(){return G(cyl(.014,.50,M.steel),cyl(.018,.11,M.rub,.19),cyl(.018,.11,M.rub,-.19),cyl(.02,.03,M.frame))},
   lat_bar(){const g=G(cyl(.014,.86,M.steel));for(const k of[-1,1]){const e=rod(V(k*.43,0,0),V(k*.54,-.055,0),.014,M.steel);g.add(e,rod(V(k*.36,0,0),V(k*.43,0,0),.018,M.rub))}return g},

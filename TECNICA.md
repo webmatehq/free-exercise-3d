@@ -35,7 +35,7 @@ Los ángulos son de flexión: 0° = articulación recta.
 | Pies | Tobillos flexionados, apoyo en los dedos | ACE |
 | Músculos | Principal: pectoral. Secundarios: tríceps, deltoides anterior | NASM |
 
-## Los otros 94 ejercicios
+## Los otros 136 ejercicios
 FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n de la biblioteca de ACE.
 
 | Ejercicio | Técnica usada | Fuentes | Decisión propia o diferencia |
@@ -134,6 +134,39 @@ FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n d
 | Crunch inverso | Muslos verticales y rodillas a 90°; las rodillas van al pecho y la pelvis se despega del suelo | FEDB | La pelvis sube ~9 cm |
 | Crunch en polea de rodillas | Cuerda junto a la cabeza, cadera quieta, se enrolla el tronco y los codos van hacia los muslos | FEDB, Workout Labs | — |
 | Press Pallof en polea | De lado a la polea, a la altura del pecho; se empuja al frente sin que gire el tronco | FEDB, BarBend | Agarre vertical con las dos manos |
+| Sentadilla en multipower | Pies un poco por delante de la barra, tronco casi erguido, muslo paralelo al suelo | FEDB, Gymshark, Fitness Volt | La barra solo sube y baja en vertical |
+| Sentadilla búlgara en multipower | Empeine trasero en el banco, espinilla delantera casi vertical, bajada recta | FEDB | — |
+| Press de banca en multipower | La barra baja en vertical al pecho medio y sube sin bloquear | FEDB | — |
+| Press inclinado en multipower | La barra baja a la parte alta del pecho | FEDB | — |
+| Press de hombros en multipower | La barra baja por delante de la cara, sin tocar la cabeza | FEDB | — |
+| Remo inclinado en multipower | Espalda recta, la barra sube al abdomen | FEDB | — |
+| Sentadilla al cajón | La cadera va atrás hasta tocar el cajón, sin dejarse caer | FEDB | Toca con los glúteos en la parte delantera del cajón |
+| Zancada caminando (sin peso y con barra) | Paso largo, rodilla trasera cerca del suelo, tronco erguido; se avanza alternando piernas | FEDB | La cámara acompaña al cuerpo |
+| Zancada con salto | Desde la zancada se salta, se cambian las piernas en el aire y se cae en zancada | FEDB | — |
+| Peso muerto con barra hexagonal | Cadera un poco por encima de las rodillas, brazos rectos a los lados, tronco más erguido que con barra recta | FEDB, MasterClass, BarBend | — |
+| Peso muerto en polea | Polea baja, brazos rectos, la cadera empuja al frente | FEDB | — |
+| Swing con pesa rusa a una mano | Bisagra de cadera, no sentadilla; la pesa llega a la altura del pecho y el brazo libre acompaña | FEDB, Nike, Gymreapers, Breaking Muscle | — |
+| Press con dos pesas rusas | De los hombros a brazos estirados sobre la cabeza | FEDB | — |
+| Press de pecho y de hombros en polea | Sentado con respaldo; las manos se juntan al estirar | FEDB | — |
+| Pájaros en polea cruzada | Poleas altas, cables cruzados, brazos casi rectos a la altura del hombro | FEDB | — |
+| Leñador en polea | De arriba a abajo en diagonal, brazos casi rectos; giran juntos tronco y cadera | FEDB, StrengthLog, Garage Gym Reviews | El giro se ve sobre todo en el tronco |
+| Remo invertido | Cuerpo recto de talones a cabeza, el pecho va a la barra | FEDB, Healthline, MasterClass | — |
+| Dominadas asistidas con banda | La banda sujeta un pie y ayuda en la subida; barbilla sobre la barra | FEDB | La banda va bajo el pie (también vale bajo la rodilla) |
+| Remo en barra T | Tronco a ~45°, espalda recta, el agarre sube al abdomen | FEDB, Legion, Athlean-X | — |
+| Remo en barra T con apoyo | Pecho en la almohadilla durante todo el recorrido | FEDB | — |
+| Rueda abdominal | De rodillas, brazos rectos, la cadera baja con el tronco sin arquear la zona lumbar | FEDB, MasterClass, PureGym | — |
+| Press de pecho en máquina y en palanca | Agarres a la altura del pecho, espalda en el respaldo | FEDB | Una con eje abajo y torre de placas, otra con eje arriba y discos |
+| Press inclinado y de hombros en palanca | Los agarres siguen el arco de la palanca | FEDB | — |
+| Remo alto y remo sentado en palanca | Alto: de arriba al pecho, muslos bajo el rodillo. Sentado: pecho apoyado, codos atrás | FEDB | — |
+| Pájaros en máquina | Pecho en la almohadilla, codos un poco doblados, manos a la altura del hombro | FEDB, BarBend, Garage Gym Reviews | — |
+| Curl Scott (barra Z y máquina) | Brazos apoyados en la almohadilla, sin bloquear el codo abajo | FEDB, BarBend, MasterClass | Codo a ~10° abajo |
+| Extensión de tríceps en máquina | Brazos apoyados y quietos, solo se mueve el antebrazo | FEDB | — |
+| Crunch en máquina | Se enrolla el tronco hacia las rodillas mientras suben un poco las piernas | FEDB | — |
+| Gemelos sentado, de pie en máquina y en prensa | Apoya la parte delantera del pie, talón por debajo y luego lo más alto posible, rodilla quieta | FEDB, Legion | — |
+| Curl femoral sentado | Rodillo tras el tobillo, muslos sujetos, rodilla de casi recta a ~100° | FEDB, NASM | — |
+| Sentadilla hack | Espalda y cadera en el respaldo, rodilla a 90° o más, sin bloquear arriba | FEDB, Healthline | Rodilla a ~107° abajo |
+| Extensión lumbar a 45° | La almohadilla queda bajo la cadera; se baja con la espalda recta y se sube hasta la línea recta, sin arquear de más | FEDB, MasterClass, Healthline | — |
+| Abducción y aducción de cadera | Espalda en el respaldo, las rodillas abren o cierran despacio | FEDB | ~8–38° por pierna |
 
 Los músculos marcados parten de los que indica FEDB, con ajustes propios donde no tenemos ese músculo dibujado (por ejemplo, la zona media de la espalda se marca como trapecio).
 
@@ -145,6 +178,7 @@ Los músculos marcados parten de los que indica FEDB, con ajustes propios donde 
 - [NASM: flexión](https://blog.nasm.org/nasm-guide-to-push-ups/form-and-technique), [UNMC: sentadilla](https://www.unmc.edu/cfhl/_documents/back_squat_transcript.txt)
 - [free-exercise-db](https://github.com/yuhonas/free-exercise-db). Fichas ACE: `acefitness.org/resources/everyone/exercise-library/<n>/`
 - Lote 7: [MasterClass: puente a una pierna](https://www.masterclass.com/articles/single-leg-glute-bridge-guide), [Nike: dead bug](https://www.nike.com/a/perfect-deadbug-form), [Sweat: pájaros sentado](https://sweat.com/exercises/seated-bent-over-rear-delt-raise), [Workout Labs: crunch en polea](https://workoutlabs.com/exercise-guide/kneeling-cable-crunches/), [BarBend: Pallof](https://barbend.com/pallof-press)
+- Lote 8: [Nike: swing](https://www.nike.com/a/kettlebell-swings), [Gymreapers: swing a una mano](https://www.gymreapers.com/blogs/news/kettlebell-single-arm-swing), [Breaking Muscle: swing a una mano](https://breakingmuscle.com/fitness/3-deadly-sins-of-the-one-armed-kettlebell-swing), [MasterClass: rueda abdominal](https://www.masterclass.com/articles/ab-wheel-guide), [PureGym: rueda abdominal](https://www.puregym.com/exercises/abs/ab-wheel-rollouts/), [Healthline: hack](https://www.healthline.com/health/fitness-exercise/hack-squat), [MasterClass: extensión lumbar](https://www.masterclass.com/articles/back-extension-exercise-guide), [Healthline: extensión lumbar](https://www.healthline.com/health/back-extension-exercise), [MasterClass: barra hexagonal](https://www.masterclass.com/articles/trap-bar-deadlift-guide), [BarBend: barra hexagonal](https://barbend.com/trap-bar-deadlift/), [NASM: curl femoral sentado](https://www.nasm.org/resource-center/exercise-library/seated-leg-curl), [Legion: gemelos sentado](https://legionathletics.com/seated-calf-raise), [StrengthLog: leñador](https://www.strengthlog.com/cable-machine-wood-chop-high-to-low/), [Garage Gym Reviews: leñador](https://www.garagegymreviews.com/wood-chop-exercise), [Healthline: remo invertido](https://www.healthline.com/health/fitness/australian-pull-up.html), [MasterClass: remo invertido](https://www.masterclass.com/articles/inverted-row-guide), [Legion: barra T](https://legionathletics.com/t-bar-row/), [Athlean-X: barra T](https://learn.athleanx.com/articles/back-for-men/how-to-do-t-bar-rows), [BarBend: curl Scott](https://barbend.com/preacher-curl/), [MasterClass: curl Scott](https://www.masterclass.com/articles/preacher-curls-guide), [BarBend: pájaros en máquina](https://barbend.com/reverse-pec-deck/), [Garage Gym Reviews: pájaros en máquina](https://www.garagegymreviews.com/reverse-pec-deck), [Gymshark: multipower](https://www.gymshark.com/blog/article/everything-you-need-to-know-about-smith-machine-squats), [Fitness Volt: multipower](https://fitnessvolt.com/smith-machine-squat/)
 - Estudios: [PMC9659300](https://pmc.ncbi.nlm.nih.gov/articles/PMC9659300/) (fondos), [PMC11565377](https://pmc.ncbi.nlm.nih.gov/articles/PMC11565377/), [PMC4262933](https://pmc.ncbi.nlm.nih.gov/articles/PMC4262933/), [PMC3867095](https://pmc.ncbi.nlm.nih.gov/articles/PMC3867095/), [PMC9121296](https://pmc.ncbi.nlm.nih.gov/articles/PMC9121296/), [PMC6047503](https://pmc.ncbi.nlm.nih.gov/articles/PMC6047503/)
 
 ## Origen y licencias

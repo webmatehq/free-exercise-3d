@@ -1,8 +1,8 @@
 # free-exercise-3d
 
-97 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
+139 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
 
-*97 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
+*139 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
 
 ![Preview of all the animations](preview.webp)
 
@@ -177,6 +177,68 @@ Click an image to open its video.
 </tr>
 <tr>
 <td align="center" width="25%"><a href="out/pallof-press.mp4"><img src="out/pallof-press.webp" width="200" alt="Pallof press"></a><br><b>Pallof press</b><br>Press Pallof en polea</td>
+<td align="center" width="25%"><a href="out/smith-machine-squat.mp4"><img src="out/smith-machine-squat.webp" width="200" alt="Smith machine squat"></a><br><b>Smith machine squat</b><br>Sentadilla en multipower</td>
+<td align="center" width="25%"><a href="out/smith-machine-bulgarian-split-squat.mp4"><img src="out/smith-machine-bulgarian-split-squat.webp" width="200" alt="Smith machine Bulgarian split squat"></a><br><b>Smith machine Bulgarian split squat</b><br>Sentadilla búlgara en multipower</td>
+<td align="center" width="25%"><a href="out/smith-machine-bench-press.mp4"><img src="out/smith-machine-bench-press.webp" width="200" alt="Smith machine bench press"></a><br><b>Smith machine bench press</b><br>Press de banca en multipower</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/smith-machine-incline-bench-press.mp4"><img src="out/smith-machine-incline-bench-press.webp" width="200" alt="Smith machine incline bench press"></a><br><b>Smith machine incline bench press</b><br>Press inclinado en multipower</td>
+<td align="center" width="25%"><a href="out/smith-machine-shoulder-press.mp4"><img src="out/smith-machine-shoulder-press.webp" width="200" alt="Smith machine shoulder press"></a><br><b>Smith machine shoulder press</b><br>Press militar en multipower</td>
+<td align="center" width="25%"><a href="out/smith-machine-bent-over-row.mp4"><img src="out/smith-machine-bent-over-row.webp" width="200" alt="Smith machine bent-over row"></a><br><b>Smith machine bent-over row</b><br>Remo inclinado en multipower</td>
+<td align="center" width="25%"><a href="out/barbell-box-squat.mp4"><img src="out/barbell-box-squat.webp" width="200" alt="Barbell box squat"></a><br><b>Barbell box squat</b><br>Sentadilla al cajón con barra</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/bodyweight-walking-lunge.mp4"><img src="out/bodyweight-walking-lunge.webp" width="200" alt="Bodyweight walking lunge"></a><br><b>Bodyweight walking lunge</b><br>Zancadas caminando</td>
+<td align="center" width="25%"><a href="out/barbell-walking-lunge.mp4"><img src="out/barbell-walking-lunge.webp" width="200" alt="Barbell walking lunge"></a><br><b>Barbell walking lunge</b><br>Zancadas caminando con barra</td>
+<td align="center" width="25%"><a href="out/split-squat-jump.mp4"><img src="out/split-squat-jump.webp" width="200" alt="Split squat jump"></a><br><b>Split squat jump</b><br>Zancada con salto alterno</td>
+<td align="center" width="25%"><a href="out/trap-bar-deadlift.mp4"><img src="out/trap-bar-deadlift.webp" width="200" alt="Trap bar deadlift"></a><br><b>Trap bar deadlift</b><br>Peso muerto con barra hexagonal</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/cable-deadlift.mp4"><img src="out/cable-deadlift.webp" width="200" alt="Cable deadlift"></a><br><b>Cable deadlift</b><br>Peso muerto en polea</td>
+<td align="center" width="25%"><a href="out/one-arm-kettlebell-swing.mp4"><img src="out/one-arm-kettlebell-swing.webp" width="200" alt="One-arm kettlebell swing"></a><br><b>One-arm kettlebell swing</b><br>Swing con kettlebell a una mano</td>
+<td align="center" width="25%"><a href="out/two-arm-kettlebell-press.mp4"><img src="out/two-arm-kettlebell-press.webp" width="200" alt="Two-arm kettlebell press"></a><br><b>Two-arm kettlebell press</b><br>Press militar con dos kettlebells</td>
+<td align="center" width="25%"><a href="out/seated-cable-chest-press.mp4"><img src="out/seated-cable-chest-press.webp" width="200" alt="Seated cable chest press"></a><br><b>Seated cable chest press</b><br>Press de pecho en polea sentado</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/seated-cable-shoulder-press.mp4"><img src="out/seated-cable-shoulder-press.webp" width="200" alt="Seated cable shoulder press"></a><br><b>Seated cable shoulder press</b><br>Press de hombros en polea sentado</td>
+<td align="center" width="25%"><a href="out/cable-rear-delt-fly.mp4"><img src="out/cable-rear-delt-fly.webp" width="200" alt="Cable rear delt fly"></a><br><b>Cable rear delt fly</b><br>Pájaros en polea cruzada</td>
+<td align="center" width="25%"><a href="out/standing-cable-wood-chop.mp4"><img src="out/standing-cable-wood-chop.webp" width="200" alt="Standing cable wood chop"></a><br><b>Standing cable wood chop</b><br>Leñador en polea</td>
+<td align="center" width="25%"><a href="out/inverted-row.mp4"><img src="out/inverted-row.webp" width="200" alt="Inverted row"></a><br><b>Inverted row</b><br>Remo invertido</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/band-assisted-pull-up.mp4"><img src="out/band-assisted-pull-up.webp" width="200" alt="Band-assisted pull-up"></a><br><b>Band-assisted pull-up</b><br>Dominadas asistidas con banda</td>
+<td align="center" width="25%"><a href="out/t-bar-row.mp4"><img src="out/t-bar-row.webp" width="200" alt="T-bar row"></a><br><b>T-bar row</b><br>Remo en barra T</td>
+<td align="center" width="25%"><a href="out/chest-supported-t-bar-row.mp4"><img src="out/chest-supported-t-bar-row.webp" width="200" alt="Chest-supported T-bar row"></a><br><b>Chest-supported T-bar row</b><br>Remo en T con apoyo de pecho</td>
+<td align="center" width="25%"><a href="out/ab-wheel-rollout.mp4"><img src="out/ab-wheel-rollout.webp" width="200" alt="Ab wheel rollout"></a><br><b>Ab wheel rollout</b><br>Rueda abdominal</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/machine-chest-press.mp4"><img src="out/machine-chest-press.webp" width="200" alt="Machine chest press"></a><br><b>Machine chest press</b><br>Press de pecho en máquina</td>
+<td align="center" width="25%"><a href="out/lever-chest-press.mp4"><img src="out/lever-chest-press.webp" width="200" alt="Leverage chest press"></a><br><b>Leverage chest press</b><br>Press de pecho en máquina de palanca</td>
+<td align="center" width="25%"><a href="out/lever-incline-chest-press.mp4"><img src="out/lever-incline-chest-press.webp" width="200" alt="Leverage incline chest press"></a><br><b>Leverage incline chest press</b><br>Press inclinado en máquina de palanca</td>
+<td align="center" width="25%"><a href="out/lever-shoulder-press.mp4"><img src="out/lever-shoulder-press.webp" width="200" alt="Leverage shoulder press"></a><br><b>Leverage shoulder press</b><br>Press de hombros en máquina de palanca</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/lever-high-row.mp4"><img src="out/lever-high-row.webp" width="200" alt="Leverage high row"></a><br><b>Leverage high row</b><br>Remo alto en máquina de palanca</td>
+<td align="center" width="25%"><a href="out/lever-seated-row.mp4"><img src="out/lever-seated-row.webp" width="200" alt="Leverage iso row"></a><br><b>Leverage iso row</b><br>Remo sentado en máquina de palanca</td>
+<td align="center" width="25%"><a href="out/reverse-machine-fly.mp4"><img src="out/reverse-machine-fly.webp" width="200" alt="Reverse machine fly"></a><br><b>Reverse machine fly</b><br>Pájaros en máquina (contractora inversa)</td>
+<td align="center" width="25%"><a href="out/preacher-curl.mp4"><img src="out/preacher-curl.webp" width="200" alt="Preacher curl"></a><br><b>Preacher curl</b><br>Curl en banco Scott</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/machine-preacher-curl.mp4"><img src="out/machine-preacher-curl.webp" width="200" alt="Machine preacher curl"></a><br><b>Machine preacher curl</b><br>Curl Scott en máquina</td>
+<td align="center" width="25%"><a href="out/machine-triceps-extension.mp4"><img src="out/machine-triceps-extension.webp" width="200" alt="Machine triceps extension"></a><br><b>Machine triceps extension</b><br>Extensión de tríceps en máquina</td>
+<td align="center" width="25%"><a href="out/ab-crunch-machine.mp4"><img src="out/ab-crunch-machine.webp" width="200" alt="Ab crunch machine"></a><br><b>Ab crunch machine</b><br>Crunch en máquina</td>
+<td align="center" width="25%"><a href="out/seated-calf-raise.mp4"><img src="out/seated-calf-raise.webp" width="200" alt="Seated calf raise"></a><br><b>Seated calf raise</b><br>Elevación de talones sentado</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/seated-leg-curl.mp4"><img src="out/seated-leg-curl.webp" width="200" alt="Seated leg curl"></a><br><b>Seated leg curl</b><br>Curl femoral sentado</td>
+<td align="center" width="25%"><a href="out/standing-calf-raise-machine.mp4"><img src="out/standing-calf-raise-machine.webp" width="200" alt="Standing calf raise machine"></a><br><b>Standing calf raise machine</b><br>Elevación de talones de pie en máquina</td>
+<td align="center" width="25%"><a href="out/leg-press-calf-raise.mp4"><img src="out/leg-press-calf-raise.webp" width="200" alt="Leg press calf raise"></a><br><b>Leg press calf raise</b><br>Gemelos en prensa</td>
+<td align="center" width="25%"><a href="out/hack-squat.mp4"><img src="out/hack-squat.webp" width="200" alt="Hack squat machine"></a><br><b>Hack squat machine</b><br>Sentadilla hack en máquina</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/back-extension.mp4"><img src="out/back-extension.webp" width="200" alt="45° back extension"></a><br><b>45° back extension</b><br>Extensión lumbar en banco a 45°</td>
+<td align="center" width="25%"><a href="out/hip-abduction-machine.mp4"><img src="out/hip-abduction-machine.webp" width="200" alt="Hip abduction machine"></a><br><b>Hip abduction machine</b><br>Abducción de cadera en máquina</td>
+<td align="center" width="25%"><a href="out/hip-adduction-machine.mp4"><img src="out/hip-adduction-machine.webp" width="200" alt="Hip adduction machine"></a><br><b>Hip adduction machine</b><br>Aducción de cadera en máquina</td>
 </tr>
 </table>
 
@@ -191,7 +253,7 @@ python render.py pushup         # one exercise, by its key in src/
 python render.py               # all of them
 ```
 
-The exercises are in `src/ex_*.js`. `check.py` looks for jumps and bad loops in every frame, and `clip.py` finds bars or dumbbells that go into the body. The previous, rounder body is kept in `src/body-classic.json`; run any tool with `LOOK=classic` to use it.
+The exercises are in `src/ex_*.js`. `check.py` looks for jumps and bad loops in every frame, `clip.py` finds bars or dumbbells that go into the body, and `solid.py` does the same for every pad, lever, frame and cable. The previous, rounder body is kept in `src/body-classic.json`; run any tool with `LOOK=classic` to use it.
 
 ## License
 
@@ -201,7 +263,7 @@ Everything in this repository is released under [CC0 1.0](LICENSE). The body com
 
 ## En español
 
-97 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
+139 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
 
 - **Videos:** en [`out/`](out), cada ejercicio tiene un video de 1080 px, otro de 540 px para móvil y una imagen fija.
 - **Lista:** [`catalog.json`](catalog.json) tiene los nombres en español e inglés, los músculos y la duración.
