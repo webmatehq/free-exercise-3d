@@ -1,8 +1,8 @@
 # free-exercise-3d
 
-139 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
+183 looping 3D exercise animations, free for everyone. Public domain (CC0): use them in any app, website or video, commercial or not, with no credit needed.
 
-*139 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
+*183 animaciones 3D de ejercicios, gratis para todos. [Leer en español](#en-español).*
 
 ![Preview of all the animations](preview.webp)
 
@@ -239,6 +239,72 @@ Click an image to open its video.
 <td align="center" width="25%"><a href="out/back-extension.mp4"><img src="out/back-extension.webp" width="200" alt="45° back extension"></a><br><b>45° back extension</b><br>Extensión lumbar en banco a 45°</td>
 <td align="center" width="25%"><a href="out/hip-abduction-machine.mp4"><img src="out/hip-abduction-machine.webp" width="200" alt="Hip abduction machine"></a><br><b>Hip abduction machine</b><br>Abducción de cadera en máquina</td>
 <td align="center" width="25%"><a href="out/hip-adduction-machine.mp4"><img src="out/hip-adduction-machine.webp" width="200" alt="Hip adduction machine"></a><br><b>Hip adduction machine</b><br>Aducción de cadera en máquina</td>
+<td align="center" width="25%"><a href="out/alternating-dumbbell-curl.mp4"><img src="out/alternating-dumbbell-curl.webp" width="200" alt="Alternating dumbbell curl"></a><br><b>Alternating dumbbell curl</b><br>Curl alterno con mancuernas</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/cable-front-raise.mp4"><img src="out/cable-front-raise.webp" width="200" alt="Cable front raise"></a><br><b>Cable front raise</b><br>Elevación frontal en polea</td>
+<td align="center" width="25%"><a href="out/cross-body-hammer-curl.mp4"><img src="out/cross-body-hammer-curl.webp" width="200" alt="Cross-body hammer curl"></a><br><b>Cross-body hammer curl</b><br>Curl martillo cruzado</td>
+<td align="center" width="25%"><a href="out/cable-crossover.mp4"><img src="out/cable-crossover.webp" width="200" alt="Cable crossover"></a><br><b>Cable crossover</b><br>Cruce de poleas altas</td>
+<td align="center" width="25%"><a href="out/decline-barbell-bench-press.mp4"><img src="out/decline-barbell-bench-press.webp" width="200" alt="Decline barbell bench press"></a><br><b>Decline barbell bench press</b><br>Press declinado con barra</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/decline-dumbbell-bench-press.mp4"><img src="out/decline-dumbbell-bench-press.webp" width="200" alt="Decline dumbbell bench press"></a><br><b>Decline dumbbell bench press</b><br>Press declinado con mancuernas</td>
+<td align="center" width="25%"><a href="out/decline-dumbbell-fly.mp4"><img src="out/decline-dumbbell-fly.webp" width="200" alt="Decline dumbbell fly"></a><br><b>Decline dumbbell fly</b><br>Aperturas declinadas con mancuernas</td>
+<td align="center" width="25%"><a href="out/feet-elevated-push-up.mp4"><img src="out/feet-elevated-push-up.webp" width="200" alt="Feet-elevated push-up"></a><br><b>Feet-elevated push-up</b><br>Flexiones con pies elevados</td>
+<td align="center" width="25%"><a href="out/drag-curl.mp4"><img src="out/drag-curl.webp" width="200" alt="Drag curl"></a><br><b>Drag curl</b><br>Curl arrastrado con barra</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/dumbbell-floor-press.mp4"><img src="out/dumbbell-floor-press.webp" width="200" alt="Dumbbell floor press"></a><br><b>Dumbbell floor press</b><br>Press en el suelo con mancuernas</td>
+<td align="center" width="25%"><a href="out/incline-dumbbell-fly.mp4"><img src="out/incline-dumbbell-fly.webp" width="200" alt="Incline dumbbell fly"></a><br><b>Incline dumbbell fly</b><br>Aperturas inclinadas con mancuernas</td>
+<td align="center" width="25%"><a href="out/incline-hammer-curl.mp4"><img src="out/incline-hammer-curl.webp" width="200" alt="Incline hammer curl"></a><br><b>Incline hammer curl</b><br>Curl martillo inclinado</td>
+<td align="center" width="25%"><a href="out/low-cable-crossover.mp4"><img src="out/low-cable-crossover.webp" width="200" alt="Low cable crossover"></a><br><b>Low cable crossover</b><br>Cruce de poleas bajas</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/neutral-grip-dumbbell-bench-press.mp4"><img src="out/neutral-grip-dumbbell-bench-press.webp" width="200" alt="Neutral-grip dumbbell bench press"></a><br><b>Neutral-grip dumbbell bench press</b><br>Press de banca con mancuernas agarre neutro</td>
+<td align="center" width="25%"><a href="out/pec-deck-fly.mp4"><img src="out/pec-deck-fly.webp" width="200" alt="Pec deck fly"></a><br><b>Pec deck fly</b><br>Aperturas en máquina (contractora)</td>
+<td align="center" width="25%"><a href="out/front-plate-raise.mp4"><img src="out/front-plate-raise.webp" width="200" alt="Front plate raise"></a><br><b>Front plate raise</b><br>Elevación frontal con disco</td>
+<td align="center" width="25%"><a href="out/band-pull-apart.mp4"><img src="out/band-pull-apart.webp" width="200" alt="Band pull-apart"></a><br><b>Band pull-apart</b><br>Aperturas con banda elástica</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/reverse-grip-triceps-pushdown.mp4"><img src="out/reverse-grip-triceps-pushdown.webp" width="200" alt="Reverse-grip triceps pushdown"></a><br><b>Reverse-grip triceps pushdown</b><br>Extensión de tríceps en polea agarre supino</td>
+<td align="center" width="25%"><a href="out/reverse-grip-barbell-row.mp4"><img src="out/reverse-grip-barbell-row.webp" width="200" alt="Reverse-grip barbell row"></a><br><b>Reverse-grip barbell row</b><br>Remo con barra agarre supino</td>
+<td align="center" width="25%"><a href="out/seated-dumbbell-curl.mp4"><img src="out/seated-dumbbell-curl.webp" width="200" alt="Seated dumbbell curl"></a><br><b>Seated dumbbell curl</b><br>Curl con mancuernas sentado</td>
+<td align="center" width="25%"><a href="out/seated-dumbbell-lateral-raise.mp4"><img src="out/seated-dumbbell-lateral-raise.webp" width="200" alt="Seated dumbbell lateral raise"></a><br><b>Seated dumbbell lateral raise</b><br>Elevaciones laterales sentado</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/v-bar-pull-up.mp4"><img src="out/v-bar-pull-up.webp" width="200" alt="V-bar pull-up"></a><br><b>V-bar pull-up</b><br>Dominadas con agarre en V</td>
+<td align="center" width="25%"><a href="out/wide-grip-barbell-bench-press.mp4"><img src="out/wide-grip-barbell-bench-press.webp" width="200" alt="Wide-grip barbell bench press"></a><br><b>Wide-grip barbell bench press</b><br>Press de banca agarre ancho</td>
+<td align="center" width="25%"><a href="out/wide-push-up.mp4"><img src="out/wide-push-up.webp" width="200" alt="Wide push-up"></a><br><b>Wide push-up</b><br>Flexiones con agarre ancho</td>
+<td align="center" width="25%"><a href="out/zottman-curl.mp4"><img src="out/zottman-curl.webp" width="200" alt="Zottman curl"></a><br><b>Zottman curl</b><br>Curl Zottman</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/barbell-lunge.mp4"><img src="out/barbell-lunge.webp" width="200" alt="Barbell lunge"></a><br><b>Barbell lunge</b><br>Zancada con barra</td>
+<td align="center" width="25%"><a href="out/barbell-step-up.mp4"><img src="out/barbell-step-up.webp" width="200" alt="Barbell step-up"></a><br><b>Barbell step-up</b><br>Subida al banco con barra</td>
+<td align="center" width="25%"><a href="out/cross-body-crunch.mp4"><img src="out/cross-body-crunch.webp" width="200" alt="Cross-body crunch"></a><br><b>Cross-body crunch</b><br>Crunch cruzado (codo a rodilla)</td>
+<td align="center" width="25%"><a href="out/farmers-walk.mp4"><img src="out/farmers-walk.webp" width="200" alt="Farmer's walk"></a><br><b>Farmer's walk</b><br>Paseo del granjero con mancuernas</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/alternating-heel-touch.mp4"><img src="out/alternating-heel-touch.webp" width="200" alt="Alternating heel touch"></a><br><b>Alternating heel touch</b><br>Toques alternos de talones</td>
+<td align="center" width="25%"><a href="out/jackknife-sit-up.mp4"><img src="out/jackknife-sit-up.webp" width="200" alt="Jackknife sit-up"></a><br><b>Jackknife sit-up</b><br>Abdominal en V (jackknife)</td>
+<td align="center" width="25%"><a href="out/jump-squat.mp4"><img src="out/jump-squat.webp" width="200" alt="Jump squat"></a><br><b>Jump squat</b><br>Sentadilla con salto</td>
+<td align="center" width="25%"><a href="out/captains-chair-leg-raise.mp4"><img src="out/captains-chair-leg-raise.webp" width="200" alt="Captain's chair leg raise"></a><br><b>Captain's chair leg raise</b><br>Elevación de piernas en paralelas con apoyo</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/overhead-squat.mp4"><img src="out/overhead-squat.webp" width="200" alt="Overhead squat"></a><br><b>Overhead squat</b><br>Sentadilla con barra sobre la cabeza</td>
+<td align="center" width="25%"><a href="out/dumbbell-plie-squat.mp4"><img src="out/dumbbell-plie-squat.webp" width="200" alt="Dumbbell plié squat"></a><br><b>Dumbbell plié squat</b><br>Sentadilla plié con mancuerna</td>
+<td align="center" width="25%"><a href="out/cable-pull-through.mp4"><img src="out/cable-pull-through.webp" width="200" alt="Cable pull-through"></a><br><b>Cable pull-through</b><br>Pull through en polea</td>
+<td align="center" width="25%"><a href="out/push-press.mp4"><img src="out/push-press.webp" width="200" alt="Push press"></a><br><b>Push press</b><br>Push press con barra</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/rack-pull.mp4"><img src="out/rack-pull.webp" width="200" alt="Rack pull"></a><br><b>Rack pull</b><br>Rack pull (peso muerto desde soportes)</td>
+<td align="center" width="25%"><a href="out/dumbbell-side-bend.mp4"><img src="out/dumbbell-side-bend.webp" width="200" alt="Dumbbell side bend"></a><br><b>Dumbbell side bend</b><br>Inclinación lateral con mancuerna</td>
+<td align="center" width="25%"><a href="out/sit-up.mp4"><img src="out/sit-up.webp" width="200" alt="Sit-up"></a><br><b>Sit-up</b><br>Abdominales completos (sit-up)</td>
+<td align="center" width="25%"><a href="out/star-jump.mp4"><img src="out/star-jump.webp" width="200" alt="Star jump"></a><br><b>Star jump</b><br>Salto de estrella</td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="out/barbell-stiff-leg-deadlift.mp4"><img src="out/barbell-stiff-leg-deadlift.webp" width="200" alt="Barbell stiff-leg deadlift"></a><br><b>Barbell stiff-leg deadlift</b><br>Peso muerto piernas rígidas con barra</td>
+<td align="center" width="25%"><a href="out/kettlebell-thruster.mp4"><img src="out/kettlebell-thruster.webp" width="200" alt="Kettlebell thruster"></a><br><b>Kettlebell thruster</b><br>Thruster con kettlebells</td>
+<td align="center" width="25%"><a href="out/toe-toucher.mp4"><img src="out/toe-toucher.webp" width="200" alt="Toe toucher"></a><br><b>Toe toucher</b><br>Toques a los pies</td>
 </tr>
 </table>
 
@@ -263,7 +329,7 @@ Everything in this repository is released under [CC0 1.0](LICENSE). The body com
 
 ## En español
 
-139 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
+183 animaciones 3D de ejercicios en bucle, gratis para todos. Son de dominio público (CC0): puedes usarlas en cualquier app, web o video, también comercial, sin dar crédito.
 
 - **Videos:** en [`out/`](out), cada ejercicio tiene un video de 1080 px, otro de 540 px para móvil y una imagen fija.
 - **Lista:** [`catalog.json`](catalog.json) tiene los nombres en español e inglés, los músculos y la duración.

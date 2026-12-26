@@ -44,7 +44,7 @@ export const front_raise={name:'dumbbell-front-raise',fedb:['Front_Two-Dumbbell_
   camera:{az:52,el:5,d:4.5,at:[0,.90,.15]},
   pose(b,t,P){const p=rep(t,this.tempo),i={};stand(b,{info:i,t:{shrug:-5,scap:2}});const a=lerp(16,94,p),e=9;two(b,i,(s,g)=>{const u=V(g*lerp(.08,.0,p),-Math.cos(a*R),Math.sin(a*R)),fa=(a+e)*R,r=arc(b,s,u,V(g*.0,-Math.cos(fa),Math.sin(fa)),X,V(0,-Math.sin(fa),-Math.cos(fa)),{pole:bk});dumb(P['dumbbell:'+s],r.at,X);return r});return{p,...i}}};
 
-export const dips={name:'triceps-dip',fedb:['Dips_-_Triceps_Version'],es:'Fondos en paralelas (tríceps)',en:'Triceps dip',tempo:TD,duration:4,primary:['triceps'],secondary:['chest','frontdelt'],gear:['dip_bars'],opts:{dip_bars:{y:1.12,x:.27}},
+export const dips={name:'triceps-dip',fedb:['Dips_-_Triceps_Version','Parallel_Bar_Dip'],es:'Fondos en paralelas (tríceps)',en:'Triceps dip',tempo:TD,duration:4,primary:['triceps'],secondary:['chest','frontdelt'],gear:['dip_bars'],opts:{dip_bars:{y:1.12,x:.27}},
   camera:{az:52,el:6,d:5.0,at:[0,1.02,.0]},
   pose(b,t){const p=rep(t,this.tempo),i={},lean=lerp(3,14,p),o={spine:-2,neck:lerp(0,-5,p),headq:lerp(0,-5,p),shrug:lerp(-6,0,p),scap:lerp(4,10,p)};body(b,V(),lean,o);const S0=reach(b,'L',V(.1,-1,lerp(0,-1.2,p))),want=V(0,lerp(1.12+.612,1.12+.365,p),lerp(.02,.15,p));body(b,V(0,want.y-S0.y,want.z-S0.z),lean,o);
     two(b,i,(s,g)=>grip(b,s,V(g*.27,1.12,0),Z,V(-g,0,0),n3(g*.18,.1,-1)));for(const s of SIDES){const g=sg(s),r=legDir(b,s,n3(g*.02,-1,lerp(.14,.06,p)),n3(-g*.10,-.28,-1),30);i['knee'+s]=r.flex;i['lg'+s]=r.short}return{p,...i}}};

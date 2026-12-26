@@ -35,7 +35,7 @@ Los ángulos son de flexión: 0° = articulación recta.
 | Pies | Tobillos flexionados, apoyo en los dedos | ACE |
 | Músculos | Principal: pectoral. Secundarios: tríceps, deltoides anterior | NASM |
 
-## Los otros 136 ejercicios
+## Los otros 180 ejercicios
 FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n de la biblioteca de ACE.
 
 | Ejercicio | Técnica usada | Fuentes | Decisión propia o diferencia |
@@ -167,6 +167,49 @@ FEDB = instrucciones de free-exercise-db (dominio público). "ACE n" = ficha n d
 | Sentadilla hack | Espalda y cadera en el respaldo, rodilla a 90° o más, sin bloquear arriba | FEDB, Healthline | Rodilla a ~107° abajo |
 | Extensión lumbar a 45° | La almohadilla queda bajo la cadera; se baja con la espalda recta y se sube hasta la línea recta, sin arquear de más | FEDB, MasterClass, Healthline | — |
 | Abducción y aducción de cadera | Espalda en el respaldo, las rodillas abren o cierran despacio | FEDB | ~8–38° por pierna |
+| Press declinado (barra y mancuernas) | Banco declinado con las piernas sujetas en rodillos; se baja al pecho y se sube hasta estirar los brazos | FEDB | Banco a ~18° |
+| Aperturas declinadas con mancuernas | Mismo banco, palmas enfrentadas, codo un poco doblado, brazos en arco hasta la altura del pecho | FEDB | Codo a ~24° |
+| Aperturas inclinadas con mancuernas | Banco a 30°, codo un poco doblado, brazos abiertos en arco | FEDB | Palmas enfrentadas todo el recorrido (FEDB gira las muñecas arriba) |
+| Press de banca agarre ancho | Manos bastante más abiertas que los hombros, la barra baja al pecho medio | FEDB | Manos a ~77 cm |
+| Press de banca con mancuernas agarre neutro | Palmas enfrentadas todo el recorrido, mancuernas junto al torso abajo | FEDB | — |
+| Press en el suelo con mancuernas | Tumbado con rodillas dobladas; se baja hasta que el brazo toca el suelo | FEDB | — |
+| Aperturas en máquina (contractora) | Espalda en el respaldo, brazos paralelos al suelo, las manos se juntan delante del pecho | FEDB | Codo un poco doblado |
+| Cruce de poleas altas | Un pie adelantado, tronco un poco inclinado, codos algo doblados, las manos se juntan abajo por delante | FEDB | Tronco a ~15° |
+| Cruce de poleas bajas | Un pie adelantado, brazos casi rectos; las manos suben y se juntan delante del pecho con las palmas hacia arriba | FEDB | — |
+| Flexiones con agarre ancho | Manos muy abiertas, cuerpo recto, el pecho baja cerca del suelo | FEDB | Manos a ~84 cm |
+| Flexiones con pies elevados | Puntas de los pies en un banco, cuerpo recto, el pecho casi toca el suelo | FEDB | Banco de 43 cm; manos a ~58 cm (FEDB: ~90 cm) |
+| Elevaciones laterales sentado | Sentado, tronco quieto, brazos hasta quedar paralelos al suelo | FEDB | — |
+| Elevación frontal en polea | De espaldas a la polea baja, un brazo sube al frente con la palma hacia abajo y el codo algo doblado | FEDB | Sube un poco por encima del hombro; la otra mano va en la cadera |
+| Elevación frontal con disco | Disco sujeto por los lados, sube un poco por encima del hombro | FEDB | — |
+| Aperturas con banda elástica | Brazos rectos al frente, se abren hasta que la banda llega al pecho | FEDB | — |
+| Dominadas con agarre en V | Palmas enfrentadas, tronco algo hacia atrás, el pecho sube hacia el agarre | FEDB | Tronco a ~30° arriba |
+| Remo con barra agarre supino | Palmas al frente, espalda recta, codos pegados, la barra sube al abdomen | FEDB | Tronco a ~66° de la vertical (FEDB: casi paralelo al suelo) |
+| Extensión de tríceps en polea agarre supino | Palmas hacia arriba, codos junto al cuerpo, solo se mueve el antebrazo | FEDB | — |
+| Curl alterno con mancuernas | Un brazo y luego el otro; la palma gira hacia arriba durante la subida | FEDB | — |
+| Curl martillo cruzado | Palma hacia dentro, la mancuerna sube hacia el hombro contrario, alternando brazos | FEDB | No llega a tocar el hombro |
+| Curl con mancuernas sentado | Sentado, la palma gira al pasar los muslos | FEDB | Sin respaldo |
+| Curl martillo inclinado | Espalda en el banco inclinado, brazos colgando, palmas enfrentadas | FEDB | Respaldo a ~52° del suelo |
+| Curl Zottman | Se sube con la palma hacia arriba, se gira arriba y se baja con la palma hacia abajo | FEDB | — |
+| Curl arrastrado con barra | La barra sube pegada al torso y los codos van hacia atrás | FEDB | — |
+| Zancada con barra | Paso largo al frente, se baja con el tronco erguido y se vuelve al inicio | FEDB | Siempre con la misma pierna |
+| Subida al banco con barra | Sube una pierna al banco, empuja con el talón y la otra la sigue | FEDB | Banco de 43 cm |
+| Sentadilla plié con mancuerna | Pies muy abiertos y puntas hacia fuera, mancuerna colgando entre las piernas | FEDB | Puntas a ~42°, rodilla a ~88° |
+| Peso muerto piernas rígidas con barra | Rodillas casi rectas y quietas, bisagra de cadera con la espalda recta | FEDB | Rodilla a ~10° |
+| Rack pull | La barra sale de los soportes a la altura de la rodilla y se sube extendiendo la cadera | FEDB | Barra a ~50 cm del suelo; agarre prono |
+| Sentadilla con barra sobre la cabeza | Agarre ancho, brazos rectos, barra sobre el centro del pie | FEDB | Rodilla a ~120° |
+| Pull through en polea | De espaldas a la polea baja, cuerda entre las piernas, el movimiento sale de la cadera | FEDB | — |
+| Sentadilla con salto | Brazos cruzados sobre el pecho, se baja, se salta y se amortigua al caer | FEDB | Muslo algo por encima de la paralela (FEDB: paralelo o más abajo) |
+| Salto de estrella | Media sentadilla, salto con brazos y piernas abiertos, se recogen al caer | FEDB | — |
+| Thruster con kettlebells | Sentadilla con las pesas en los hombros y press al subir, en un solo gesto | FEDB | Rodilla a ~112° |
+| Push press con barra | Pequeña flexión de rodillas, empuje de piernas y press sobre la cabeza | Decisión propia (FEDB no trae instrucciones) | Rodilla a ~44° en el impulso |
+| Paseo del granjero | Pasos cortos, espalda recta, mancuernas a los lados | FEDB | La cámara acompaña al cuerpo; ritmo tranquilo (FEDB: lo más rápido posible) |
+| Abdominales completos (sit-up) | Rodillas dobladas, manos detrás de la cabeza, el tronco sube hacia los muslos | FEDB | Pies sin sujetar |
+| Crunch cruzado | Manos detrás de la cabeza, un hombro va hacia la rodilla contraria, alternando | FEDB | — |
+| Abdominal en V (jackknife) | Tumbado y estirado; suben a la vez el tronco, los brazos y las piernas | FEDB | Piernas a ~44°, rodilla algo doblada |
+| Toques a los pies | Piernas en vertical, zona lumbar en el suelo, las manos van hacia los pies | FEDB | — |
+| Elevación de piernas en paralelas con apoyo | Antebrazos en las almohadillas, espalda en el respaldo, piernas hasta la horizontal | FEDB | Rodilla algo doblada (~22–35°) |
+| Inclinación lateral con mancuerna | Una mancuerna, la otra mano en la cadera, solo se dobla la cintura | FEDB | Baja hacia el lado de la mancuerna y sube un poco pasado el centro (FEDB: se inclina al lado contrario) |
+| Toques alternos de talones | Hombros despegados del suelo, se dobla la cintura para tocar un talón y luego el otro | FEDB | — |
 
 Los músculos marcados parten de los que indica FEDB, con ajustes propios donde no tenemos ese músculo dibujado (por ejemplo, la zona media de la espalda se marca como trapecio).
 
